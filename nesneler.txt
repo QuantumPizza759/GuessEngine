@@ -1,0 +1,1086 @@
+# Format: isim|boyut|etiketler
+# boyut: 0=cebe sığar, 1=elde tutulur, 2=mikrodalgaya sığar, 3=insan/mobilya boyu, 4=dev
+# etiket: tag (evet 1.0), tag+ (genellikle 0.65), tag~ (bazen 0.2), tag- (genellikle hayır -0.45), !tag (kesin hayır -1.0)
+
+# --- MEMELİLER ---
+kedi|2|memeli yirtici tuy kuyruk dortayak gece yum ses keskin kahve~ beyaz~ siyah~ sari~ gun orman_c~ banyo~ salon+ yat+ bahce+ sokak+ eski oyun~ evcil
+köpek|3|memeli yirtici tuy kuyruk dortayak ses gurultu hizli salon+ bahce+ sokak+ dis+ eski koku~ kahve~ siyah~ beyaz~ koru+ oyun~ gun evcil
+at|4|memeli ciftlik tuy kuyruk dortayak hizli dis bahce~ ulasim+ eski kahve+ beyaz~ siyah~ agir !boynuz !yirtici
+eşek|3|memeli ciftlik tuy kuyruk dortayak ses gurultu dis ulasim+ eski gri~ kahve+ uzun~
+katır|3|memeli ciftlik tuy kuyruk dortayak dis ulasim+ agir eski kahve+
+inek|4|memeli ciftlik tuy kuyruk dortayak boynuz ses dis agir beyaz~ siyah~ kahve~ eski sutlu~
+öküz|4|memeli ciftlik tuy kuyruk dortayak boynuz dis agir eski kahve+ siyah~
+manda|4|memeli ciftlik tuy kuyruk dortayak boynuz suda~ yuzer~ dis agir siyah+ eski
+koyun|3|memeli ciftlik tuy yum kuyruk dortayak suru ses dis beyaz+ eski bahce~
+keçi|3|memeli ciftlik tuy kuyruk dortayak boynuz dis orman_c+ ses beyaz~ siyah~ kahve+ eski
+tavşan|2|memeli ciftlik~ vahsi~ tuy yum kuyruk dortayak hizli beyaz~ kahve+ gri~ bahce+ orman_c+ dis+ evcil+
+hamster|0|memeli tuy yum kuyruk dortayak gece kahve+ beyaz~ oyun~ evcil
+fare|0|memeli vahsi tuy kuyruk dortayak gece hizli gri+ kahve~ beyaz~ tehlike~
+sıçan|1|memeli vahsi tuy kuyruk dortayak gece hizli gri+ siyah~ kahve~ tehlike+ sokak~
+sincap|1|memeli vahsi tuy yum kuyruk dortayak orman_c bahce+ dis hizli kahve+ sari~
+kirpi|1|memeli vahsi diken kuyruk~ dortayak gece orman_c bahce+ dis kahve+ siyah~
+köstebek|1|memeli vahsi tuy dortayak gece orman_c bahce~ dis siyah+ kahve~
+yarasa|1|memeli vahsi ucar kanat tuy gece ses orman_c dis siyah+ kahve~ tehlike~
+fil|4|memeli vahsi boynuz kuyruk dortayak agir dev suru dis orman_c~ ses gri eski
+aslan|4|memeli vahsi yirtici tehlike tuy kuyruk dortayak suru ses gurultu hizli dis sari+ kahve+ eski
+kaplan|4|memeli vahsi yirtici tehlike tuy kuyruk dortayak hizli dis orman_c renkli sari+ siyah~ eski
+leopar|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak gece hizli dis orman_c sari+ renkli siyah~
+çita|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak hizli dis sari+ renkli
+jaguar|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak yuzer~ hizli dis orman_c sari+ renkli
+panter|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak gece hizli dis orman_c siyah+
+vaşak|3|memeli vahsi yirtici tuy kuyruk dortayak orman_c dis kahve+ renkli~
+ayı|4|memeli vahsi yirtici tehlike tuy kuyruk~ dortayak agir orman_c dis kahve+ siyah~
+kutup ayısı|4|memeli vahsi yirtici tehlike tuy dortayak yuzer soguk mevsim~ beyaz+ agir dis
+panda|4|memeli vahsi tuy kuyruk~ dortayak orman_c dis beyaz+ siyah+ yum agir
+kurt|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak suru gece ses gurultu hizli orman_c dis gri~ beyaz~ siyah~
+tilki|2|memeli vahsi yirtici tuy kuyruk dortayak gece hizli orman_c dis sari+ kirmizi~ kahve~
+çakal|3|memeli vahsi yirtici tuy kuyruk dortayak suru gece ses orman_c dis kahve+ gri~
+sırtlan|3|memeli vahsi yirtici tehlike tuy kuyruk dortayak suru gece ses dis kahve+ renkli~
+geyik|4|memeli vahsi tuy kuyruk dortayak boynuz suru hizli orman_c dis kahve+
+zürafa|4|memeli vahsi tuy kuyruk dortayak boynuz~ uzun suru dis sari+ kahve+ renkli
+zebra|4|memeli vahsi tuy kuyruk dortayak suru hizli dis beyaz+ siyah+ renkli
+su aygırı|4|memeli vahsi tehlike suda yuzer kuyruk dortayak agir deniz dis kahve~ gri~
+gergedan|4|memeli vahsi tehlike boynuz kuyruk dortayak agir dis gri
+maymun|3|memeli vahsi tuy kuyruk dortayak~ suru ses orman_c dis kahve+ siyah~ ikiayak~
+şempanze|3|memeli vahsi tuy dortayak~ suru ses orman_c dis siyah+ kahve~ ikiayak~
+goril|4|memeli vahsi tuy suru agir tehlike~ orman_c dis siyah+ ikiayak+
+orangutan|3|memeli vahsi tuy orman_c dis sari+ kahve+ uzun~ ikiayak~
+kanguru|4|memeli vahsi tuy kuyruk ikiayak hizli suru dis kahve+
+koala|2|memeli vahsi tuy yum dortayak agac~ orman_c dis gri
+tembel hayvan|2|memeli vahsi tuy dortayak orman_c dis kahve+ gri~
+kunduz|2|memeli vahsi tuy kuyruk suda yuzer dortayak orman_c deniz dis kahve+
+su samuru|2|memeli vahsi yirtici tuy kuyruk suda yuzer dortayak deniz orman_c dis kahve+
+rakun|2|memeli vahsi tuy kuyruk dortayak gece orman_c sokak~ dis gri~ siyah~
+kokarca|2|memeli vahsi tuy kuyruk dortayak gece koku orman_c dis siyah+ beyaz+
+porsuk|2|memeli vahsi tuy kuyruk dortayak gece orman_c dis siyah+ beyaz+
+gelincik|1|memeli vahsi yirtici tuy kuyruk dortayak uzun hizli orman_c dis kahve+ beyaz~
+yunus|4|memeli vahsi yirtici suda yuzer deniz kuyruk hizli suru ses dis gri mavi~
+balina|4|memeli vahsi suda yuzer deniz kuyruk agir dev suru ses dis mavi~ siyah~ gri~
+fok|3|memeli vahsi yirtici suda yuzer deniz soguk kuyruk suru ses dis gri+ kahve~
+deniz aslanı|4|memeli vahsi yirtici suda yuzer deniz kuyruk suru ses gurultu dis kahve+
+mors|4|memeli vahsi suda yuzer deniz soguk boynuz agir suru ses dis kahve+
+deve|4|memeli ciftlik~ vahsi~ tuy kuyruk dortayak dis ulasim+ agir suru kahve+ sari~ eski
+lama|3|memeli ciftlik~ tuy yum kuyruk dortayak dis beyaz+ kahve+
+domuz|3|memeli ciftlik~ vahsi~ kuyruk dortayak dis agir ses kirmizi~
+yaban domuzu|3|memeli vahsi tehlike boynuz kuyruk dortayak gece orman_c dis kahve+ siyah~
+bizon|4|memeli vahsi tuy boynuz kuyruk dortayak suru agir dis kahve+
+karıncayiyen|3|memeli vahsi tuy kuyruk uzun dortayak orman_c dis kahve+ gri~
+
+# --- KUŞLAR ---
+kartal|3|kus vahsi yirtici tehlike~ ucar kanat gaga kuyruk hizli gok dis orman_c kahve+ siyah~ ikiayak
+şahin|2|kus vahsi yirtici ucar kanat gaga kuyruk hizli dis orman_c kahve+ gok gri+ beyaz~
+atmaca|2|kus vahsi yirtici ucar kanat gaga kuyruk hizli gok dis orman_c kahve+ siyah~
+akbaba|3|kus vahsi yirtici ucar kanat gaga kuyruk gok dis siyah+ kahve+
+baykuş|2|kus vahsi yirtici ucar kanat gaga kuyruk gece ses gok orman_c dis kahve+ beyaz~ ikiayak
+güvercin|1|kus vahsi~ evcil~ ucar kanat gaga kuyruk suru sokak bahce gok dis gri beyaz~ gun ikiayak
+serçe|0|kus vahsi ucar kanat gaga kuyruk suru ses bahce sokak gok dis kahve+ gun
+karga|2|kus vahsi ucar kanat gaga kuyruk suru ses gurultu sokak bahce gok dis siyah+
+saksağan|2|kus vahsi ucar kanat gaga kuyruk ses bahce sokak gok dis siyah+ beyaz+
+papağan|2|kus vahsi~ ucar kanat gaga kuyruk ses gurultu renkli yesil~ kirmizi~ mavi~ sari~ oyun~ evcil+
+muhabbet kuşu|0|kus ucar kanat gaga kuyruk ses yesil~ mavi~ sari~ renkli salon+ evcil
+kanarya|0|kus ucar kanat gaga kuyruk ses muzik~ sari+ salon+ evcil
+bülbül|0|kus vahsi ucar kanat gaga kuyruk ses muzik~ orman_c bahce dis kahve+
+kırlangıç|1|kus vahsi ucar kanat gaga kuyruk hizli mevsim gok dis siyah+ beyaz~
+ağaçkakan|1|kus vahsi ucar kanat gaga kuyruk ses orman_c dis renkli siyah+ kirmizi~ beyaz~
+martı|2|kus vahsi ucar kanat gaga kuyruk yuzer suru ses deniz sokak~ gok dis beyaz+ gri ikiayak
+pelikan|3|kus vahsi yirtici ucar kanat gaga kuyruk yuzer deniz gok dis beyaz+ ikiayak
+leylek|3|kus vahsi ucar kanat gaga uzun mevsim gok dis bahce~ beyaz+ siyah+ ikiayak
+flamingo|3|kus vahsi ucar~ kanat gaga uzun yuzer~ suru deniz dis kirmizi+ renkli ikiayak
+kuğu|3|kus vahsi ucar~ kanat gaga yuzer suda deniz dis beyaz+ siyah~ ikiayak
+ördek|2|kus ciftlik~ vahsi~ ucar~ kanat gaga yuzer suda deniz ses bahce~ dis renkli yesil~ beyaz~ kahve~ ikiayak
+kaz|3|kus ciftlik~ vahsi~ ucar~ kanat gaga yuzer suda ses gurultu bahce~ dis beyaz+ gri~ ikiayak
+tavuk|2|kus ciftlik kanat gaga ses bahce dis kahve~ beyaz~ siyah~ !ucar ikiayak
+horoz|2|kus ciftlik kanat gaga ses gurultu bahce dis renkli kirmizi~ kahve~ siyah~ !ucar ikiayak
+hindi|3|kus ciftlik kanat gaga ses bahce dis siyah+ kahve+ !ucar ikiayak
+tavus kuşu|3|kus vahsi kanat gaga kuyruk renkli mavi+ yesil+ susle~ bahce~ dis
+penguen|3|kus vahsi yuzer suda kanat gaga soguk suru deniz dis siyah+ beyaz+ !ucar ikiayak
+devekuşu|4|kus vahsi kanat gaga hizli uzun dis agir siyah+ beyaz~ !ucar ikiayak
+sinek kuşu|0|kus vahsi ucar kanat gaga hizli bahce dis yesil+ renkli
+tukan|2|kus vahsi ucar kanat gaga orman_c dis siyah+ sari+ renkli
+
+# --- BALIKLAR VE DENİZ CANLILARI ---
+köpekbalığı|4|balik vahsi yirtici tehlike deniz hizli kuyruk keskin gri+ beyaz~ dev
+hamsi|0|balik vahsi deniz suru yenir~ tuzlu~ gri~ mavi~ pisir~ mut~
+somon|2|balik vahsi deniz yenir~ kirmizi~ gri~ pisir~ mut~
+ton balığı|3|balik vahsi yirtici deniz hizli yenir~ gri~ mavi~
+sazan|2|balik vahsi deniz yenir~ kahve~ gri~
+levrek|2|balik vahsi yirtici deniz yenir~ gri~ beyaz~
+japon balığı|0|balik deniz~ salon~ sari+ renkli evcil
+palyaço balığı|0|balik vahsi deniz sari+ beyaz+ renkli
+vatoz|3|balik vahsi tehlike~ yassi kuyruk deniz gri~ kahve~
+piranha|1|balik vahsi yirtici tehlike deniz suru keskin gri~ kirmizi~
+kılıç balığı|4|balik vahsi yirtici deniz hizli uzun keskin mavi+ gri~
+yılan balığı|2|balik vahsi tehlike~ uzun deniz kahve~ siyah~
+deniz atı|0|balik vahsi deniz kuyruk sari~ kahve~
+ahtapot|2|!balik hayvan suda yuzer vahsi yirtici deniz yum kahve~ kirmizi~ beyaz~
+kalamar|2|!balik hayvan suda yuzer vahsi yirtici deniz uzun beyaz~ kirmizi~
+denizanası|1|!balik hayvan suda yuzer vahsi tehlike deniz seffaf yum beyaz~ mavi~
+denizyıldızı|1|!balik hayvan suda vahsi deniz sert diken kirmizi~ sari+
+yengeç|1|!balik hayvan suda vahsi kabuk boynuz tehlike~ deniz kirmizi+ kahve~
+ıstakoz|2|!balik hayvan suda vahsi kabuk boynuz uzun deniz kirmizi+ kahve~
+karides|0|!balik hayvan suda vahsi kabuk deniz kirmizi~ yenir~
+midye|0|!balik hayvan suda vahsi kabuk sert deniz siyah+ yenir~
+istiridye|1|!balik hayvan suda vahsi kabuk sert deniz gri~ kahve~
+mercan|2|!balik hayvan suda vahsi sert diken deniz kirmizi~ renkli sabit
+deniz süngeri|1|!balik hayvan suda vahsi yum delik deniz sari+ sabit
+balon balığı|1|balik vahsi tehlike deniz yuv diken sari+ renkli
+
+# --- SÜRÜNGENLER VE AMFİBİLER ---
+yılan|2|surungen vahsi yirtici tehlike uzun kabuk kuyruk orman_c dis yesil~ kahve~ siyah~ renkli
+kobra|3|surungen vahsi yirtici tehlike uzun kabuk kuyruk orman_c dis kahve+ siyah~
+piton|4|surungen vahsi yirtici tehlike uzun kabuk agir orman_c dis kahve+ yesil~ renkli
+timsah|4|surungen vahsi yirtici tehlike kabuk kuyruk dortayak suda yuzer deniz uzun agir yesil+ kahve~
+kaplumbağa|2|surungen vahsi~ kabuk sert kuyruk dortayak suda~ yuzer~ bahce dis yesil+ kahve~ evcil~
+deniz kaplumbağası|3|surungen vahsi kabuk sert yuzer suda deniz yesil+ kahve~
+bukalemun|1|surungen vahsi kabuk kuyruk dortayak orman_c dis renkli yesil~
+kertenkele|1|surungen vahsi kabuk kuyruk dortayak hizli dis bahce kahve~ yesil~ gri~
+iguana|2|surungen vahsi kabuk kuyruk dortayak orman_c dis yesil+
+kurbağa|1|amfibi hayvan suda yuzer vahsi dortayak ses deniz bahce dis yesil+ kahve~
+semender|1|amfibi hayvan suda~ vahsi kuyruk dortayak orman_c dis siyah+ sari+ renkli
+
+# --- BÖCEKLER VE OMURGASIZLAR ---
+arı|0|bocek ucar kanat tehlike ses suru bahce orman_c dis sari+ siyah+ renkli
+eşek arısı|0|bocek ucar kanat tehlike ses suru bahce dis sari+ siyah+ renkli
+karınca|0|bocek suru bahce sokak orman_c dis siyah+ kahve~ kirmizi~
+kelebek|0|bocek ucar kanat renkli mevsim bahce orman_c dis sari~ mavi~ kirmizi~
+güve|0|bocek ucar kanat gece kahve+ gri~
+sinek|0|bocek ucar kanat ses hizli dis gun siyah+
+sivrisinek|0|bocek ucar kanat tehlike~ gece ses mevsim dis siyah+ kahve~
+hamamböceği|0|bocek gece hizli kabuk kahve+ siyah~ mut~ banyo~
+uğur böceği|0|bocek ucar kanat kabuk yuv bahce dis kirmizi+ siyah+ renkli
+ateş böceği|0|bocek ucar kanat gece isik orman_c bahce dis siyah+ sari+
+çekirge|0|bocek ucar~ kanat ses bahce dis yesil+ kahve~
+cırcır böceği|0|bocek gece ses muzik~ bahce dis siyah+ kahve~
+yusufçuk|0|bocek ucar kanat uzun deniz bahce dis mavi~ yesil~ renkli
+peygamber devesi|0|bocek yirtici ucar~ kanat uzun orman_c bahce dis yesil+ kahve~
+örümcek|0|bocek yirtici tehlike~ gece dis bahce siyah+ kahve~
+akrep|1|bocek yirtici tehlike kabuk boynuz kuyruk gece dis siyah+ sari~ kahve~
+kene|0|bocek tehlike orman_c dis kahve+ siyah~
+solucan|0|bocek uzun yum islak bahce orman_c dis kahve~ kirmizi~
+salyangoz|0|bocek kabuk sert yuv islak bahce dis kahve+ sari~
+sümüklü böcek|0|bocek yum islak bahce dis kahve+ gri~
+kırkayak|0|bocek uzun orman_c dis kahve+ siyah~
+çıyan|0|bocek tehlike uzun orman_c dis kahve+ kirmizi~
+pire|0|bocek hizli siyah+ kahve+ evcil~
+termit|0|bocek suru orman_c dis kahve~ beyaz~
+
+# --- MEYVELER VE KURUYEMİŞLER ---
+elma|1|meyve tatli~ eksi~ soguk_ye yuv sert cekirdek kirmizi~ yesil~ sari~ mut gun eski
+armut|1|meyve tatli soguk_ye cekirdek yesil~ sari~ mut eski
+muz|1|meyve tatli soguk_ye yum uzun soyulur sari+ !kirmizi mut gun
+portakal|1|meyve tatli~ eksi~ soguk_ye yuv soyulur cekirdek sari+ koku mut mevsim
+mandalina|0|meyve tatli eksi~ soguk_ye yuv soyulur sari+ koku mut mevsim
+limon|0|meyve eksi soguk_ye yuv soyulur cekirdek sari+ koku mut sos~
+greyfurt|1|meyve eksi soguk_ye yuv soyulur kirmizi~ sari~ mut
+çilek|0|meyve tatli soguk_ye yum kirmizi+ koku mevsim mut atistirma
+kiraz|0|meyve tatli soguk_ye yuv cekirdek kirmizi+ mevsim mut
+vişne|0|meyve eksi soguk_ye yuv cekirdek kirmizi+ mevsim mut
+şeftali|1|meyve tatli soguk_ye yuv yum cekirdek sari+ kirmizi~ mevsim mut
+kayısı|0|meyve tatli soguk_ye yuv yum cekirdek sari+ mevsim mut
+erik|0|meyve eksi~ tatli~ soguk_ye yuv cekirdek yesil~ mavi~ kirmizi~ mevsim mut
+üzüm|0|meyve tatli soguk_ye yuv suru~ yesil~ mavi~ siyah~ mevsim mut eski
+karpuz|2|meyve tatli soguk_ye yuv sert soyulur cekirdek yesil+ kirmizi+ agir mevsim mut
+kavun|2|meyve tatli soguk_ye yuv sert soyulur cekirdek sari+ koku mevsim mut
+nar|1|meyve tatli~ eksi~ soguk_ye yuv sert soyulur cekirdek kirmizi+ mevsim mut
+incir|0|meyve tatli soguk_ye yum mavi~ siyah~ yesil~ mevsim mut
+kivi|0|meyve eksi~ tatli~ soguk_ye yuv soyulur kahve+ yesil+ mut
+ananas|2|meyve tatli~ eksi~ soguk_ye sert diken soyulur sari+ kahve~ mut
+mango|1|meyve tatli soguk_ye yuv cekirdek sari+ kirmizi~ mut
+avokado|1|meyve tuzlu~ soguk_ye yuv yum soyulur cekirdek yesil+ kahvalti~ mut
+hindistan cevizi|2|meyve tatli soguk_ye yuv sert soyulur sivi~ kahve+ beyaz~
+hurma|0|meyve tatli soguk_ye yum cekirdek kahve+ eski
+böğürtlen|0|meyve tatli~ eksi~ soguk_ye yum siyah+ mavi~ mevsim
+ahududu|0|meyve tatli eksi~ soguk_ye yum kirmizi+ mevsim
+yaban mersini|0|meyve tatli~ eksi~ soguk_ye yuv mavi+
+dut|0|meyve tatli soguk_ye yum beyaz~ siyah~ kirmizi~ mevsim
+ayva|1|meyve eksi~ soguk_ye yuv sert cekirdek sari+ mevsim mut
+zeytin|0|meyve tuzlu soguk_ye yuv cekirdek kahvalti yesil~ siyah+ mut eski
+ceviz|0|meyve tuzlu~ soguk_ye yuv sert soyulur kahve+ atistirma eski mut
+fındık|0|meyve tatli~ tuzlu~ soguk_ye yuv sert soyulur kahve+ atistirma mut
+badem|0|meyve tuzlu~ soguk_ye sert soyulur kahve+ beyaz~ atistirma mut
+antep fıstığı|0|meyve tuzlu soguk_ye yuv sert soyulur yesil+ atistirma mut
+yer fıstığı|0|meyve tuzlu soguk_ye sert soyulur kahve+ atistirma mut
+kestane|0|meyve tatli~ sicak_ye~ pisir~ sert soyulur kahve+ mevsim
+kaju|0|meyve tuzlu soguk_ye sert beyaz~ kahve~ atistirma
+
+# --- SEBZELER ---
+domates|1|sebze tuzlu soguk_ye~ pisir~ yuv yum kirmizi+ kahvalti mut gun
+salatalık|1|sebze tuzlu soguk_ye uzun sert yesil+ kahvalti mut gun
+biber|1|sebze tuzlu~ eksi~ soguk_ye~ pisir~ uzun yesil+ kirmizi~ sari~ mut
+patlıcan|1|sebze tuzlu pisir uzun yum mavi+ siyah~ mut
+kabak|2|sebze tuzlu pisir uzun yesil~ sari~ mut
+balkabağı|2|sebze tatli~ tuzlu~ pisir yuv sert soyulur sari+ mevsim mut
+havuç|1|sebze tatli~ soguk_ye~ pisir~ uzun sert sari+ mut
+patates|1|sebze tuzlu pisir sicak_ye yuv sert soyulur kahve+ sari+ mut gun
+soğan|1|sebze eksi~ tuzlu pisir~ yuv soyulur koku beyaz~ sari~ kirmizi~ mut gun sos~
+sarımsak|0|sebze eksi~ tuzlu pisir~ yuv soyulur koku beyaz+ mut sos+
+pırasa|2|sebze tuzlu pisir uzun yesil+ beyaz+ mut
+ıspanak|1|sebze tuzlu pisir yum yassi yesil+ mut
+marul|2|sebze tuzlu soguk_ye yum yassi yesil+ mut
+lahana|2|sebze tuzlu soguk_ye~ pisir~ yuv beyaz~ yesil+ mavi~ mut
+brokoli|1|sebze tuzlu pisir yesil+ mut
+karnabahar|2|sebze tuzlu pisir yuv beyaz+ mut
+turp|0|sebze eksi~ soguk_ye yuv sert kirmizi+ beyaz~ mut
+pancar|1|sebze tatli~ pisir~ yuv sert kirmizi+ mut
+kereviz|1|sebze tuzlu pisir~ yuv beyaz+ yesil~ mut
+enginar|1|sebze tuzlu pisir yuv sert yesil+ mut
+bezelye|0|sebze tuzlu pisir yuv yesil+ mut
+fasulye|0|sebze tuzlu pisir yesil~ beyaz~ kirmizi~ mut
+mercimek|0|sebze tuzlu pisir toz kirmizi~ yesil~ sari~ mut
+nohut|0|sebze tuzlu pisir yuv sari+ beyaz~ mut
+mısır|1|sebze tatli~ tuzlu~ pisir sicak_ye silindir sari+ mut atistirma~
+mantar|1|sebze tuzlu pisir yum beyaz~ kahve+ orman_c~ mut
+maydanoz|0|sebze tuzlu soguk_ye yesil+ koku mut sos+
+nane|0|sebze soguk_ye~ yesil+ koku mut bahce~ sos+
+fesleğen|0|sebze tuzlu yesil+ koku mut bahce~ sos+
+zencefil|0|sebze eksi~ pisir~ sert kahve+ koku mut sos+
+
+# --- BİTKİLER, AĞAÇLAR VE ÇİÇEKLER ---
+gül|1|cicek diken koku kirmizi~ beyaz~ sari~ bahce eski susle
+lale|1|cicek kirmizi~ sari~ mavi~ beyaz~ renkli bahce mevsim susle
+papatya|0|cicek beyaz+ sari+ bahce orman_c dis
+ayçiçeği|3|cicek yuv sari+ kahve~ bahce dis uzun
+orkide|2|cicek beyaz~ mavi~ kirmizi~ salon+ susle
+lavanta|1|cicek mavi+ koku bahce orman_c dis
+menekşe|0|cicek mavi+ bahce salon~ susle
+karanfil|0|cicek kirmizi+ beyaz~ koku bahce susle
+nilüfer|1|cicek suda deniz beyaz~ kirmizi~ yesil+ dis
+kaktüs|1|bitki diken sert susle yesil+ salon+ ofis~ dis~
+çam ağacı|4|agac diken yesil+ kahve+ orman_c bahce mevsim~ koku eski
+meşe ağacı|4|agac kahve+ yesil+ orman_c bahce eski agir
+çınar ağacı|4|agac kahve+ yesil+ sokak bahce orman_c eski
+palmiye|4|agac uzun yesil+ kahve+ deniz bahce dis sicak diken~ mevsim
+bambu|3|bitki uzun silindir sert yesil+ orman_c dis
+çim|1|bitki yum yesil+ bahce dis zemin gun
+yosun|0|bitki yum islak yesil+ orman_c deniz dis
+sarmaşık|2|bitki uzun yesil+ bahce dis zemin
+yonca|0|bitki yesil+ bahce orman_c dis
+eğrelti otu|1|bitki yesil+ orman_c dis
+zeytin ağacı|4|agac yesil+ kahve+ bahce dis eski diken~ tuzlu~ meyve~ orman_c~
+elma ağacı|4|agac cicek~ yesil+ kahve+ bahce dis
+buğday|1|bitki uzun sari+ dis eski
+pirinç|0|toz !sebze yenir tuzlu pisir sicak_ye beyaz+ mut eski dogal
+
+# --- YİYECEK VE TATLILAR ---
+ekmek|2|hamur yenir tuzlu yum kahvalti gun mut eski kahve+ beyaz~
+simit|1|hamur yenir tuzlu yuv delik kahvalti sokak atistirma kahve+ gun
+poğaça|1|hamur yenir tuzlu yum kahvalti atistirma sari+ kahve+
+börek|1|hamur yenir tuzlu sicak_ye~ pisir yassi kahvalti sari+ kahve+
+pide|2|hamur yenir tuzlu sicak_ye pisir yassi etli~ sutlu~ kahve+
+lahmacun|2|hamur yenir tuzlu sicak_ye pisir yassi etli kirmizi~ kahve+
+pizza|2|hamur yenir tuzlu sicak_ye pisir yuv yassi sutlu etli~ renkli
+hamburger|1|hamur yenir tuzlu sicak_ye pisir etli sutlu~ kahve+ renkli
+sandviç|1|hamur yenir tuzlu soguk_ye kahvalti~ atistirma etli~ sutlu~
+tost|1|hamur yenir tuzlu sicak_ye pisir yassi kahvalti sutlu~ kahve+
+makarna|1|hamur yenir tuzlu sicak_ye pisir uzun~ sari+ mut gun
+pilav|1|yenir tuzlu sicak_ye pisir toz beyaz+ mut gun
+çorba|1|yenir tuzlu sicak_ye pisir sivi mut gun sari~ kirmizi~
+köfte|1|yenir tuzlu sicak_ye pisir etli yuv kahve+ mut
+döner|1|yenir tuzlu sicak_ye pisir etli kahve+ sokak
+kebap|1|yenir tuzlu sicak_ye pisir etli uzun~ kahve+
+sucuk|1|yenir tuzlu pisir etli silindir kirmizi+ koku kahvalti
+salam|1|yenir tuzlu soguk_ye etli yuv yassi kirmizi+ kahvalti
+sosis|1|yenir tuzlu pisir etli uzun silindir kirmizi+ kahvalti
+yumurta|0|yenir tuzlu pisir yuv kirilir soyulur beyaz+ kahvalti mut gun eski
+peynir|1|yenir tuzlu soguk_ye sutlu yum~ beyaz+ sari~ kahvalti mut gun
+tereyağı|1|yenir tuzlu soguk_ye sutlu yum sari+ beyaz~ kahvalti mut
+yoğurt|1|yenir eksi~ soguk_ye sutlu yum beyaz+ mut gun
+bal|1|yenir tatli soguk_ye dogal sivi~ sari+ kahvalti mut eski sos~
+reçel|1|yenir tatli soguk_ye kirmizi~ sari~ kahvalti mut
+çikolata|1|tatli atistirma soguk_ye sert kahve+ mut canta~
+şeker|0|tatli atistirma soguk_ye sert renkli~ beyaz~
+pasta|2|tatli yum sutlu hamur yuv renkli mut
+kek|2|tatli yum hamur kahve+ sari~ mut
+kurabiye|0|tatli atistirma hamur yuv sert kahve+ mut
+bisküvi|0|tatli atistirma hamur yassi sert sari+ kahve+ canta~ mut
+dondurma|1|tatli atistirma soguk_ye soguk yum sutlu beyaz~ renkli mevsim sogut
+baklava|1|tatli hamur yesil~ sari~ kahve+ eski mut
+lokum|0|tatli yum atistirma beyaz~ kirmizi~ yesil~ renkli eski
+helva|1|tatli yum kahve+ beyaz~ eski
+sütlaç|1|tatli soguk_ye sutlu yum beyaz+ mut
+künefe|1|tatli sicak_ye sutlu hamur sari+ kahve+
+waffle|1|tatli hamur sicak_ye renkli kahve+
+krep|1|tatli~ tuzlu~ hamur yassi yum kahvalti sari+
+cips|1|yenir tuzlu atistirma soguk_ye yassi sert sari+ canta~
+patlamış mısır|1|yenir tuzlu atistirma sicak_ye hafif beyaz+ sari~
+turşu|1|yenir tuzlu eksi soguk_ye islak yesil+ kirmizi~ koku mut
+ketçap|1|sos yenir eksi~ tatli~ sivi~ kirmizi+ mut
+mayonez|1|sos yenir tuzlu sivi~ beyaz+ mut
+hardal|1|sos yenir eksi~ sivi~ sari+ mut
+tuz|0|sos yenir tuzlu toz beyaz+ sert mut gun eski
+karabiber|0|sos yenir eksi toz siyah+ koku mut gun
+un|1|yenir toz hamur beyaz+ mut eski
+zeytinyağı|1|sos yenir sivi sari+ yesil~ mut eski
+sirke|1|sos eksi sivi koku seffaf~ kahve~ mut temiz~
+menemen|1|yenir tuzlu sicak_ye pisir kahvalti kirmizi+ sari~ mut
+omlet|1|yenir tuzlu sicak_ye pisir yassi kahvalti sari+ mut
+patates kızartması|1|yenir tuzlu sicak_ye pisir uzun atistirma sari+ mut
+salata|2|yenir tuzlu eksi~ soguk_ye sebze renkli yesil+ kirmizi~ mut
+sushi|0|yenir tuzlu soguk_ye etli yuv renkli beyaz~ siyah~
+taco|1|yenir tuzlu sicak_ye etli~ hamur sari+ renkli
+
+# --- İÇECEKLER ---
+su|1|icecek dogal seffaf gun mut banyo~ ofis okul eski soguk_ye !sicak_ye
+maden suyu|1|icecek dogal~ seffaf tuzlu~ soguk_ye mut
+süt|1|icecek sutlu beyaz+ soguk_ye sicak_ye~ kahvalti mut gun eski
+ayran|1|icecek sutlu tuzlu eksi~ beyaz+ soguk_ye mut
+kefir|1|icecek sutlu eksi beyaz+ soguk_ye mut
+çay|1|icecek sicak_ye kirmizi+ kahve+ kahvalti koku mut gun eski
+kahve|1|icecek sicak_ye eksi~ siyah+ kahve+ koku kahvalti ofis mut gun
+türk kahvesi|1|icecek sicak_ye eksi~ kahve+ siyah+ koku toz~ mut eski
+sıcak çikolata|1|icecek sicak_ye tatli sutlu kahve+ mevsim mut
+salep|1|icecek sicak_ye tatli sutlu beyaz+ mevsim koku
+boza|1|icecek soguk_ye tatli eksi~ sari+ mevsim eski
+kola|1|icecek tatli soguk_ye siyah+ atistirma
+limonata|1|icecek tatli eksi soguk_ye sari+ koku mevsim
+meyve suyu|1|icecek tatli soguk_ye sari~ kirmizi~ kahvalti
+gazoz|1|icecek tatli soguk_ye seffaf+
+şalgam|1|icecek tuzlu eksi soguk_ye kirmizi+ mavi~
+smoothie|1|icecek tatli soguk_ye renkli kirmizi~ sari~ yesil~
+enerji içeceği|1|icecek tatli soguk_ye sari~ renkli modern
+
+# --- MUTFAK EŞYALARI VE MUTFAK ALETLERİ ---
+çatal|1|yapim metal sert keskin servis mut elle uzun parlak gun eski gri+
+kaşık|1|yapim metal sert ici~ servis mut elle uzun parlak gun eski gri+
+bıçak|1|yapim metal sert keskin keser servis mut elle uzun parlak sapli gun eski gri+
+tabak|2|yapim tas sert yuv yassi ici~ kirilir servis mut beyaz+ gun eski
+kase|1|yapim tas sert yuv ici kirilir servis mut beyaz+ gun eski
+bardak|1|yapim cam sert silindir ici seffaf kirilir servis mut gun eski
+kupa|1|yapim tas sert silindir ici sapli kirilir servis mut ofis~ gun
+çay bardağı|0|yapim cam sert silindir ici seffaf kirilir servis mut
+fincan|1|yapim tas sert silindir ici sapli kirilir servis mut beyaz+
+sürahi|2|yapim cam~ plas~ sert silindir ici sapli kapak~ kirilir~ servis mut
+termos|2|yapim metal sert silindir ici kapak sicak~ soguk~ servis canta mut dis sogut+
+şişe|1|yapim cam~ plas~ sert silindir ici kapak seffaf~ mut gun
+matara|1|yapim metal~ plas~ sert silindir ici kapak canta spor okul gun
+tencere|2|yapim metal sert yuv ici sapli kapak servis pisir mut agir eski gri+
+tava|2|yapim metal sert yuv yassi sapli servis pisir mut siyah+ eski
+düdüklü tencere|2|yapim metal sert silindir ici sapli kapak ses gurultu servis pisir mut agir
+çaydanlık|2|yapim metal sert ici sapli kapak parlak sicak servis mut eski
+cezve|1|yapim metal sert silindir ici sapli sicak servis mut eski
+rende|1|yapim metal sert delik keskin keser servis mut elle
+süzgeç|2|yapim metal~ plas~ delik ici servis mut
+kesme tahtası|2|yapim ahsap~ plas~ sert yassi kose servis mut kahve~
+oklava|2|yapim ahsap sert uzun silindir servis mut eski
+merdane|2|yapim ahsap sert silindir sapli servis mut eski
+çırpıcı|1|yapim metal sert sapli servis mut elle
+spatula|1|yapim plas~ metal~ yassi uzun sapli servis mut elle
+kepçe|2|yapim metal sert ici uzun sapli servis mut elle
+maşa|1|yapim metal sert uzun servis mut elle gri+
+soyacak|1|yapim metal plas~ keskin keser servis mut elle
+tirbuşon|0|yapim metal sert keskin sapli servis mut elle
+konserve açacağı|1|yapim metal sert keskin keser servis mut elle
+peçete|1|yapim kagit yum hafif yassi temiz mut beyaz+ gun
+mutfak havlusu|1|yapim kumas yum yassi temiz mut
+sünger|0|yapim plas yum hafif delik islak temiz mut sari+
+bulaşık deterjanı|1|yapim sivi plas~ kapak temiz mut koku
+fırın tepsisi|2|yapim metal sert kose yassi servis pisir mut
+saklama kabı|2|yapim plas~ cam~ ici kapak sakla mut seffaf~
+kavanoz|1|yapim cam sert silindir ici kapak seffaf kirilir sakla mut
+tuzluk|0|yapim cam~ tas~ delik kapak ici kirilir~ servis mut
+tepsi|2|yapim metal~ plas~ ahsap~ yassi sert kose~ servis mut
+pipet|1|yapim plas uzun silindir delik hafif servis mut renkli~
+kürdan|0|yapim ahsap sert uzun keskin hafif servis mut
+buzdolabı|4|yapim elek metal beyaz+ kose ici kapak sogut kablo isik~ mut agir sabit gun
+fırın|3|yapim elek metal cam kose ici kapak isi pisir mut kablo agir sabit
+mikrodalga|2|yapim elek metal cam kose ici kapak isi tuslu kablo mut ses
+bulaşık makinesi|3|yapim elek metal kose ici kapak islak temiz kablo tuslu mut sabit
+tost makinesi|2|yapim elek metal kose isi pisir kablo kapak mut
+blender|2|yapim elek plas~ cam~ silindir keskin doner ses gurultu kablo mut
+mikser|2|yapim elek plas~ metal doner ses kablo sapli mut
+kettle|2|yapim elek plas~ metal~ ici kapak sapli isi kablo mut
+kahve makinesi|2|yapim elek plas~ metal kose ici tuslu kablo isi mut ses
+aspiratör|3|yapim elek metal kose isik doner ses kablo mut sabit
+ocak|3|yapim elek~ motor~ metal kose isi pisir mut sabit
+mutfak tartısı|1|yapim elek plas~ cam~ yassi olc mut ekran~
+buz kalıbı|2|yapim plas~ kaucuk~ yassi kose soguk mut sogut
+
+# --- MOBİLYA VE EV EŞYALARI ---
+yatak|4|mobilya yapim ahsap~ kumas yum kose yat uyku sabit agir eski gun
+yastık|2|mobilya yapim kumas yum hafif kose yat uyku beyaz+ gun
+yorgan|3|mobilya yapim kumas yum kose yat uyku mevsim~ gun
+battaniye|2|mobilya yapim kumas yum yassi yat salon uyku mevsim~
+çarşaf|2|mobilya yapim kumas yum yassi yat uyku beyaz~ gun
+koltuk|4|mobilya yapim kumas ahsap~ yum salon uyku sabit agir gun deri~
+kanepe|4|mobilya yapim kumas ahsap~ yum uzun kose salon uyku sabit agir deri~
+sandalye|3|mobilya yapim ahsap~ plas~ metal~ ayakli sert mut salon ofis okul sabit~ eski
+tabure|2|mobilya yapim ahsap~ plas~ ayakli sert yuv~ sabit~
+masa|3|mobilya yapim ahsap~ cam~ metal~ ayakli kose yassi salon mut ofis okul sabit agir eski
+sehpa|3|mobilya yapim ahsap~ cam~ ayakli kose yassi salon sabit
+çalışma masası|3|mobilya yapim ahsap kose ayakli ofis yat okul masa sabit
+gardırop|4|mobilya yapim ahsap kose ici kapak yat sakla sabit agir
+komodin|2|mobilya yapim ahsap kose ici yat sakla sabit
+kitaplık|4|mobilya yapim ahsap kose ici salon ofis okul sakla sabit
+ayakkabılık|3|mobilya yapim ahsap kose ici sakla sabit
+ayna|2|mobilya yapim cam parlak yassi kirilir banyo yat salon zemin bakim~ eski
+halı|3|mobilya yapim kumas yum yassi kose salon yat zemin susle renkli eski
+kilim|3|yapim kumas yum yassi kose salon zemin susle renkli eski
+perde|3|yapim kumas yum yassi katlanir salon yat zemin koru~
+avize|2|yapim cam~ metal~ isik parlak kirilir salon zemin susle sabit elek
+abajur|2|yapim kumas~ cam~ elek isik kablo yat salon masa susle
+masa lambası|2|yapim metal~ plas~ elek isik kablo ofis yat masa
+lamba|1|yapim cam~ metal~ elek isik salon yat banyo zemin
+ampul|0|yapim cam sert yuv kirilir seffaf elek isik gun
+priz|0|yapim plas sert kose delik zemin elek sabit gun
+uzatma kablosu|2|yapim plas metal kablo uzun delik elek ofis salon
+klima|3|yapim elek plas metal kose beyaz+ sogut isi~ ses zemin sabit
+vantilatör|3|yapim elek plas metal doner ses sogut kablo salon yat mevsim
+kalorifer|3|yapim metal sert beyaz+ isi zemin sabit salon yat
+soba|3|yapim metal sert sicak isi agir siyah~ salon eski
+şömine|4|yapim tas sert sicak isi salon sabit eski
+çalar saat|1|yapim elek~ pil~ plas~ metal~ olc ses gurultu yat masa uyku~
+duvar saati|2|yapim pil plas~ cam~ yuv olc zemin salon ofis mut
+tablo|2|yapim ahsap~ kagit~ kose yassi yazili susle salon ofis zemin
+çerçeve|1|yapim ahsap~ plas~ cam~ kose yassi kirilir susle salon masa zemin
+vazo|2|yapim cam~ tas~ silindir ici kirilir susle salon masa
+saksı|2|yapim tas~ plas~ ici bahce~ salon susle
+mum|1|yapim isik sicak koku~ silindir yum~ susle eski
+kibrit|0|yapim ahsap kagit hafif kose sicak isik eski
+çakmak|0|yapim plas~ metal~ cep sicak isik gun
+şemsiye|2|yapim kumas metal katlanir uzun sapli koru mevsim dis sokak
+çöp kutusu|2|yapim plas~ metal~ ici kapak~ sakla temiz mut banyo ofis
+askı|2|yapim plas~ ahsap~ metal~ yat sakla hafif
+ütü|2|yapim elek metal plas isi sicak kablo sapli yassi kumas~ temiz~
+ütü masası|3|yapim metal kumas katlanir ayakli yassi temiz
+çamaşır makinesi|3|yapim elek metal kose ici kapak doner ses gurultu islak temiz banyo sabit
+kurutma makinesi|3|yapim elek metal kose ici kapak doner isi ses banyo sabit
+elektrikli süpürge|3|yapim elek plas metal doner ses gurultu kablo teker temiz
+robot süpürge|2|yapim elek plas yuv yassi pil net doner temiz modern zemin
+paspas|3|yapim plas kumas uzun sapli islak temiz banyo mut
+süpürge|3|yapim plas~ ahsap~ uzun sapli disli temiz
+kova|2|yapim plas~ metal~ ici sapli islak temiz banyo bahce~
+kilit|0|yapim metal sert agir bagla koru kapak~ dis~ eski gri+
+anahtar|0|yapim metal sert bagla koru canta cep gun eski gri+
+kapı zili|0|yapim elek plas~ ses zemin dis sabit
+kumbara|1|yapim tas~ plas~ metal~ ici delik para sakla
+kapı|4|yapim ahsap~ metal~ kose yassi katlanir sapli koru zemin sabit eski
+pencere|3|yapim cam ahsap~ plas~ kose yassi seffaf kirilir katlanir zemin sabit
+merdiven|4|yapim ahsap~ metal~ tas~ ayakli~ sabit~ tamir~ dis~ zemin
+balkon|4|yapi tas kose zemin bahce~
+masa örtüsü|2|yapim kumas yum yassi mut salon susle
+şişme yatak|3|yapim plas yum hafif katlanir uyku bahce~
+
+# --- BANYO VE KİŞİSEL BAKIM ---
+diş fırçası|0|yapim plas disli uzun sapli bakim temiz banyo elle gun
+diş macunu|0|yapim plas silindir kapak bakim temiz banyo koku gun
+diş ipi|0|yapim plas ipli bakim temiz banyo canta~
+sabun|0|yapim koku islak yum~ bakim temiz banyo mut gun eski
+sıvı sabun|1|yapim sivi plas koku islak bakim temiz banyo mut gun
+şampuan|1|yapim plas silindir kapak islak bakim temiz banyo beyaz+ sivi koku+
+saç kremi|1|yapim plas silindir koku islak bakim temiz banyo beyaz+ yum !sivi kapak
+duş jeli|1|yapim plas silindir kapak koku islak bakim temiz banyo seffaf~ renkli sivi
+havlu|2|yapim kumas yum yassi islak bakim temiz banyo deniz gun
+bornoz|2|yapim kumas yum giy islak bakim temiz banyo yat~
+lif|1|yapim kumas~ plas~ yum delik islak bakim temiz banyo
+tarak|0|yapim plas~ ahsap~ disli yassi bakim banyo yat canta~ gun
+saç fırçası|1|yapim plas~ ahsap~ disli sapli bakim banyo yat
+saç kurutma makinesi|2|yapim elek plas ses gurultu isi kablo sapli bakim banyo
+saç düzleştirici|1|yapim elek plas metal isi kablo uzun bakim banyo yat
+tıraş bıçağı|0|yapim plas metal keskin keser bakim temiz banyo elle
+tıraş makinesi|1|yapim elek pil~ plas metal keser ses bakim banyo
+tırnak makası|0|yapim metal sert keskin keser bakim banyo canta~
+törpü|0|yapim metal~ kagit~ yassi diken~ bakim banyo canta~
+cımbız|0|yapim metal sert uzun bakim banyo canta~
+ruj|0|yapim plas silindir kapak kirmizi+ bakim canta~
+oje|0|yapim cam sivi kapak renkli bakim canta~
+parfüm|1|yapim cam sivi kapak koku kirilir seffaf~ bakim banyo yat canta~ gun
+deodorant|1|yapim metal~ plas~ silindir kapak koku bakim banyo canta~ gun
+krem|1|yapim plas~ yum~ kapak koku bakim banyo yat canta~
+güneş kremi|1|yapim plas sivi~ kapak koru bakim deniz mevsim canta~
+ıslak mendil|1|yapim kumas plas~ islak temiz bakim canta~ gun
+tuvalet kağıdı|1|yapim kagit silindir yum delik beyaz+ temiz banyo gun
+kulak çubuğu|0|yapim plas kumas hafif uzun bakim banyo
+yara bandı|0|yapim plas kumas yum hafif koru bakim hastane canta~
+termometre|0|yapim plas~ cam~ ekran~ olc bakim hastane banyo~
+baskül|2|yapim cam~ plas~ metal~ yassi kose olc bakim banyo
+klozet|3|yapim tas sert beyaz+ ici kapak islak temiz banyo sabit
+lavabo|3|yapim tas sert beyaz+ ici islak temiz banyo sabit
+küvet|4|yapim tas~ plas~ beyaz+ ici islak temiz banyo sabit
+duş başlığı|1|yapim metal~ plas~ delik islak temiz banyo sabit
+musluk|1|yapim metal parlak islak sapli~ banyo mut sabit
+pamuk|0|yapim kumas yum hafif beyaz+ bakim hastane banyo
+gözlük temizleme bezi|0|yapim kumas yum yassi hafif temiz canta~
+
+# --- GİYSİ, AYAKKABI VE AKSESUAR ---
+tişört|2|giysi kumas yum yassi mevsim~ yat~ gun renkli~
+gömlek|2|giysi kumas yum yassi tuslu ofis~ gun renkli~
+kazak|2|giysi kumas yum mevsim~ yat~
+hırka|2|giysi kumas yum katlanir tuslu~ mevsim~
+sweatshirt|2|giysi kumas yum mevsim~ spor~
+ceket|2|giysi kumas~ deri~ yum katlanir tuslu~ mevsim~
+mont|2|giysi kumas~ yum koru mevsim dis sokak
+kaban|3|giysi kumas~ yum uzun koru mevsim dis sokak
+yağmurluk|2|giysi plas yum hafif koru mevsim dis sokak
+pantolon|2|giysi kumas yum uzun gun
+kot pantolon|2|giysi kumas sert~ uzun mavi+ gun
+şort|2|giysi kumas yum mevsim deniz~ spor~
+etek|2|giysi kumas yum renkli~
+elbise|2|giysi kumas yum uzun renkli~
+takım elbise|3|giysi kumas yum tuslu ofis siyah~
+pijama|2|giysi kumas yum yat uyku gun
+eşofman|2|giysi kumas yum spor gun
+çorap|0|giysi kumas yum cift hafif gun
+mayo|1|giysi kumas yum islak deniz mevsim spor~
+şapka|1|giysi kumas~ yum~ koru mevsim dis bahce
+bere|1|giysi kumas yum mevsim dis sokak
+atkı|2|giysi kumas yum uzun mevsim dis sokak
+eldiven|1|giysi kumas~ yum cift koru mevsim dis deri~
+kemer|1|giysi kumas~ uzun metal~ siyah~ kahve~ gun deri+
+kravat|1|giysi kumas yum uzun ofis renkli~
+papyon|0|giysi kumas yum renkli~
+ayakkabı|2|ayakkabi kumas~ kaucuk~ cift ipli~ sert~ sokak dis gun deri+
+spor ayakkabı|2|ayakkabi kumas kaucuk cift ipli spor sokak dis gun
+bot|2|ayakkabi kaucuk~ cift ipli~ agir mevsim sokak dis deri+
+çizme|2|ayakkabi kaucuk~ cift uzun mevsim dis islak~ deri+
+sandalet|2|ayakkabi deri~ plas~ cift mevsim dis deniz~
+terlik|2|ayakkabi kaucuk~ kumas~ cift hafif banyo yat salon deniz~ gun
+topuklu ayakkabı|2|ayakkabi cift sert~ ayakli~ deri+
+gözlük|1|yapim giy cam plas~ metal~ katlanir seffaf kirilir bakim~ gun canta~
+güneş gözlüğü|1|yapim giy cam plas~ metal~ siyah+ katlanir koru mevsim deniz dis canta~
+kol saati|0|yapim giy metal~ deri~ pil~ olc yuv parlak gun
+yüzük|0|yapim giy metal yuv delik susle eski parlak+ para+
+kolye|0|yapim giy metal ipli parlak susle eski
+küpe|0|yapim giy metal cift parlak susle eski
+bilezik|0|yapim giy metal parlak yuv delik susle eski ipli~ renkli~ ses~
+toka|0|yapim giy plas~ metal~ susle bakim canta~
+sırt çantası|2|yapim giy kumas ici sakla okul canta sokak dis
+el çantası|2|yapim giy kumas~ ici sapli sakla canta deri+
+cüzdan|0|yapim kumas~ katlanir ici para sakla cep canta gun deri+
+valiz|3|yapim plas~ kumas~ teker ici sapli kose sakla ulasim~
+bavul|3|yapim plas~ teker ici sapli kose sakla ulasim~ deri~
+düğme|0|yapim plas~ ahsap~ yuv yassi delik bagla
+fermuar|0|yapim metal plas uzun disli bagla
+eşarp|1|giysi kumas yum yassi renkli~
+yelek|2|giysi kumas yum tuslu~ mevsim~
+önlük|2|giysi kumas yum yassi mut koru
+maske|0|giysi kumas~ plas~ yum hafif koru hastane~
+mendil|0|giysi kumas~ kagit~ yum hafif temiz cep canta~
+
+# --- ELEKTRONİK, TEKNOLOJİ VE İLETİŞİM ---
+akıllı telefon|0|elek pil ekran net ilet tuslu~ ses muzik isik modern gun canta cep masa cam metal plas kose yassi
+bilgisayar|3|elek ekran net ilet kablo ofis okul salon masa modern gun kose
+dizüstü bilgisayar|2|elek pil ekran net ilet tuslu katlanir ofis okul canta modern masa gun kose yassi
+tablet|2|elek pil ekran net ilet modern gun canta masa cam metal kose yassi
+televizyon|3|elek ekran net~ ses muzik salon yat modern gun kablo kose yassi cam siyah+ zemin sabit
+monitör|3|elek ekran kablo ofis masa modern kose yassi siyah+ cam
+klavye|2|elek tuslu ofis masa modern kose yassi plas siyah~ yazili
+bilgisayar faresi|0|elek pil~ kablo~ tuslu ofis masa modern plas yuv
+yazıcı|2|elek kablo kagit ofis okul yazili tuslu ses masa modern kose
+tarayıcı|2|elek kablo ofis okul masa modern kose yassi
+hoparlör|2|elek ses muzik net~ pil~ kablo salon ofis modern
+kulaklık|1|elek pil~ kablo~ ses muzik giy modern canta gun
+mikrofon|1|elek ses muzik kablo~ silindir siyah+ metal modern
+kamera|1|elek pil ekran~ cam net~ modern gun canta~
+fotoğraf makinesi|1|elek pil ekran cam tuslu modern canta~
+kumanda|1|elek pil tuslu plas salon yat uzun siyah+ gun
+şarj aleti|0|elek kablo plas modern gun canta cep
+powerbank|1|elek pil modern canta cep kose yassi plas~
+USB bellek|0|elek modern ofis okul canta cep metal~ plas~ sakla
+hard disk|1|elek modern ofis masa sakla kose yassi
+hafıza kartı|0|elek modern canta kose yassi plas
+modem|2|elek net kablo isik ofis salon masa modern plas kose
+kablo|1|elek uzun plas metal kaucuk katlanir gun
+pil|0|elek silindir metal agir~ modern gun
+akü|2|elek motor agir kose metal plas
+oyun konsolu|2|elek ekran~ net oyun salon modern kablo kose
+oyun kolu|1|elek pil~ tuslu oyun salon modern plas
+akıllı saat|0|elek pil ekran net giy olc modern gun
+projeksiyon|2|elek isik ofis okul salon kablo modern kose
+radyo|2|elek pil~ kablo~ ses muzik tuslu eski modern~
+drone|2|elek pil ucar doner gok modern dis oyun~
+hesap makinesi|0|elek pil ekran tuslu olc ofis okul masa kose yassi
+e-kitap okuyucu|1|elek pil ekran net~ yazi modern canta kose yassi
+uydu anteni|3|elek metal yuv dis sabit zemin modern
+robot|3|elek motor~ modern hareket doner~ ses~
+GPS|1|elek pil ekran net ulasim modern
+
+# --- OKUL, OFİS VE KIRTASİYE ---
+kalem|0|kirtasiye yazi uzun silindir elle gun cep canta masa
+kurşun kalem|0|kirtasiye ahsap yazi uzun silindir keskin~ elle eski
+tükenmez kalem|0|kirtasiye plas yazi uzun silindir kapak~ elle gun
+dolma kalem|0|kirtasiye metal~ yazi uzun silindir kapak eski elle
+keçeli kalem|0|kirtasiye plas yazi uzun silindir kapak renkli
+fosforlu kalem|0|kirtasiye plas yazi silindir kapak sari+ renkli
+boya kalemi|0|kirtasiye ahsap yazi uzun renkli cok_parca
+tebeşir|0|kirtasiye tas yazi silindir beyaz+ toz kirilir
+silgi|0|kirtasiye kaucuk yum yazi kose beyaz~
+kalemtıraş|0|kirtasiye plas metal keskin keser yazi
+cetvel|1|kirtasiye plas~ ahsap~ uzun yassi olc yazili yazi
+pergel|0|kirtasiye metal keskin yazi olc
+makas|1|kirtasiye metal plas keskin keser elle mut~ ofis okul gri+
+yapıştırıcı|0|kirtasiye plas silindir kapak yazi bagla
+bant|1|kirtasiye plas yuv delik bagla yazi
+zımba|1|kirtasiye metal plas bagla masa ofis okul gri+
+ataç|0|kirtasiye metal hafif bagla ofis okul gri+
+raptiye|0|kirtasiye metal keskin bagla ofis okul gri+
+dosya|2|kirtasiye plas~ kagit~ yassi kose sakla hafif yum~ seffaf~ eski~
+klasör|2|kirtasiye kagit~ plas~ yassi kose sakla agir~ sert delik metal~
+defter|2|kirtasiye kagit yassi kose yazi katlanir yazili canta masa
+kitap|2|kirtasiye kagit yassi kose yazi katlanir yazili salon~ yat~ masa canta eski
+sözlük|2|kirtasiye kagit yassi kose yazi yazili agir masa
+ansiklopedi|2|kirtasiye kagit yassi kose yazi yazili agir
+roman|2|kirtasiye kagit yassi kose yazi yazili salon~ yat~
+çizgi roman|2|kirtasiye kagit yassi kose yazi yazili renkli oyun~
+dergi|2|kirtasiye kagit yassi yazi yazili renkli salon masa
+gazete|2|kirtasiye kagit yassi katlanir yazi yazili gun eski
+takvim|2|kirtasiye kagit yassi olc yazili zemin masa gun
+ajanda|1|kirtasiye kagit yassi kose yazi yazili canta masa
+not kağıdı|0|kirtasiye kagit yassi hafif yazi sari+ masa
+zarf|1|kirtasiye kagit yassi hafif ilet kapak~ beyaz+
+mektup|1|kirtasiye kagit yassi ilet yazi yazili eski
+pul|0|kirtasiye kagit yassi hafif yazili renkli ilet eski
+harita|2|kirtasiye kagit yassi katlanir yazili renkli okul~ dis~ eski
+beyaz tahta|3|kirtasiye plas~ metal~ yassi kose yazi okul ofis sabit beyaz+
+kara tahta|3|kirtasiye ahsap~ tas~ yassi kose yazi okul siyah+ sabit eski
+küre|2|kirtasiye plas~ doner yuv yazili renkli okul masa ofis
+büyüteç|1|yapim cam metal~ seffaf yuv sapli olc okul~ ofis~
+mikroskop|2|yapim metal cam olc okul ofis hastane masa agir
+teleskop|3|yapim metal cam uzun ayakli olc uzay~ dis
+dürbün|1|yapim metal plas cam cift olc dis
+diploma|2|kirtasiye kagit yassi yazili para~
+
+# --- ALET, HIRDAVAT VE BAHÇE ---
+çekiç|1|alet yapim metal ahsap sert agir sapli tamir elle eski gri+
+tornavida|1|alet yapim metal plas sert uzun sapli tamir elle
+pense|1|alet yapim metal plas sert sapli tamir elle bagla
+İngiliz anahtarı|1|alet yapim metal sert agir sapli tamir elle gri+
+testere|2|alet yapim metal ahsap keskin keser disli sapli tamir elle
+matkap|2|alet yapim elek motor~ pil~ metal plas keser doner ses gurultu tamir
+vida|0|alet yapim metal keskin silindir disli bagla tamir gri+
+çivi|0|alet yapim metal keskin uzun bagla tamir eski gri+
+somun|0|alet yapim metal yuv delik bagla tamir gri+
+cıvata|0|alet yapim metal disli bagla tamir gri+
+zımpara|1|alet yapim kagit diken yassi tamir elle
+balta|2|alet yapim metal ahsap keskin keser sapli tamir orman_c dis eski
+kürek|3|alet yapim metal ahsap uzun sapli keser tamir bahce dis
+kazma|3|alet yapim metal ahsap keskin uzun sapli keser tamir bahce dis
+tırmık|3|alet yapim metal ahsap disli uzun sapli tamir bahce dis
+çapa|3|alet yapim metal ahsap keskin uzun sapli tamir bahce dis
+bahçe makası|2|alet yapim metal plas keskin keser tamir bahce dis
+sulama kabı|2|alet yapim plas~ metal~ ici sapli delik islak bahce dis
+bahçe hortumu|3|alet yapim kaucuk plas uzun silindir yum~ islak bahce dis
+el arabası|3|alet yapim metal teker ici sapli bahce dis tamir
+şerit metre|0|alet yapim metal plas olc katlanir tamir cep
+su terazisi|2|alet yapim plas metal sivi uzun olc tamir
+el feneri|1|alet yapim elek pil isik silindir tuslu canta dis
+lehim|1|alet yapim elek metal isi sicak kablo tamir
+ip|1|yapim kumas uzun yum katlanir ipli bagla
+halat|2|yapim kumas uzun agir~ ipli bagla dis
+zincir|2|yapim metal agir uzun ipli bagla dis gri+
+kanca|0|yapim metal keskin bagla
+asma kilit|0|yapim metal agir bagla koru dis
+kaynak makinesi|3|alet yapim elek metal isik isi sicak gurultu tamir
+rulo|2|alet yapim plas kumas silindir sapli tamir
+boya kutusu|2|alet yapim metal sivi ici kapak tamir renkli~
+tutkal|1|alet yapim plas sivi bagla tamir koku
+silikon tabancası|1|alet yapim elek plas isi sicak kablo tamir
+çakı|0|alet yapim metal keskin keser katlanir cep dis
+pompa|2|alet yapim plas metal uzun tamir bahce~ dis~
+jeneratör|3|alet yapim elek motor metal agir gurultu tamir dis
+kompresör|3|alet yapim elek motor metal agir gurultu tamir
+
+# --- TAŞITLAR VE ULAŞIM ---
+araba|4|tasit motor teker metal cam sokak dis hizli gurultu gun modern eski~
+taksi|4|tasit motor teker metal cam sari+ sokak dis hizli gurultu
+otobüs|4|tasit motor teker metal cam uzun sokak dis agir gurultu gun
+minibüs|4|tasit motor teker metal cam sokak dis gurultu
+kamyon|4|tasit motor teker metal cam agir sakla~ sokak dis gurultu
+tır|4|tasit motor teker metal cam uzun agir sakla~ sokak dis gurultu
+kamyonet|4|tasit motor teker metal cam sokak dis agir
+ambulans|4|tasit motor teker metal cam beyaz+ kirmizi~ isik ses gurultu hastane koru sokak dis hizli
+itfaiye aracı|4|tasit motor teker metal cam kirmizi+ isik ses gurultu koru sokak dis hizli
+polis arabası|4|tasit motor teker metal cam mavi~ beyaz~ isik ses gurultu koru sokak dis hizli
+çöp kamyonu|4|tasit motor teker metal temiz sokak dis gurultu agir
+traktör|4|tasit motor teker metal agir gurultu bahce~ dis eski~
+buldozer|4|tasit motor metal agir gurultu tamir dis sari+ yassi keser~
+ekskavatör|4|tasit motor metal agir gurultu tamir dis sari+ uzun doner ici
+vinç|4|tasit motor metal uzun agir tamir dis sari+
+forklift|4|tasit motor teker metal agir tamir sakla
+tren|4|tasit motor~ elek~ teker metal uzun hizli gurultu dis eski
+metro|4|tasit elek teker metal uzun hizli gurultu modern
+tramvay|4|tasit elek teker metal uzun sokak dis modern~
+hızlı tren|4|tasit elek teker metal uzun hizli modern dis
+bisiklet|3|tasit teker metal spor~ dis sokak bahce hafif~ eski
+motosiklet|3|tasit motor teker metal hizli gurultu sokak dis
+scooter|2|tasit teker metal hafif katlanir sokak dis spor~
+elektrikli scooter|2|tasit elek pil teker metal hizli sokak dis modern
+kaykay|2|tasit ahsap teker spor oyun sokak dis hafif
+paten|1|tasit giy teker cift spor oyun dis
+uçak|4|tasit motor kanat ucar gok hizli gurultu metal dis modern
+helikopter|4|tasit motor doner ucar gok hizli gurultu metal dis
+planör|4|tasit kanat ucar gok dis hafif
+sıcak hava balonu|4|tasit ucar gok yuv renkli isi dis
+zeplin|4|tasit ucar gok yuv uzun dis
+roket|4|tasit motor ucar gok uzay hizli gurultu metal modern uzun
+uzay mekiği|4|tasit motor kanat ucar gok uzay hizli modern
+gemi|4|tasit motor yuzer suda deniz metal dis uzun eski agir+ beyaz~
+vapur|4|tasit motor yuzer suda deniz metal dis gurultu
+feribot|4|tasit motor yuzer suda deniz metal agir dis teker~ gun sokak~
+yat|4|tasit motor yuzer suda deniz beyaz+ dis
+tekne|4|tasit motor~ yuzer suda deniz ahsap~ plas~ dis
+sandal|3|tasit ahsap~ yuzer suda deniz dis eski
+kano|3|tasit plas~ ahsap~ yuzer suda deniz uzun spor dis
+denizaltı|4|tasit motor yuzer suda deniz metal agir modern dis
+jet ski|3|tasit motor yuzer suda deniz hizli gurultu spor dis
+yelkenli|4|tasit yuzer suda deniz kumas~ dis eski
+at arabası|4|tasit ahsap teker eski dis
+kızak|3|tasit ahsap~ plas~ mevsim soguk dis
+teleferik|4|tasit elek gok ipli metal dis
+asansör|4|tasit elek metal kose kablo~ ici tuslu sabit~ gun
+yürüyen merdiven|4|tasit elek metal disli tuslu~ gun
+tank|4|tasit motor metal agir gurultu tehlike koru dis
+tekerlekli sandalye|3|tasit teker metal katlanir hastane bakim
+bebek arabası|3|tasit teker kumas metal katlanir sokak dis agir+ kose~ sakla+
+paraşüt|3|yapim kumas ucar gok hafif katlanir ipli koru dis
+
+# --- SPOR, OYUN VE OYUNCAK ---
+futbol topu|1|spor_esya oyun yuv beyaz+ siyah+ kaucuk~ dis bahce sokak deri~
+basketbol topu|1|spor_esya oyun yuv sari+ kaucuk dis bahce deri~
+voleybol topu|1|spor_esya oyun yuv renkli beyaz~ kaucuk~ deri~ deniz~
+tenis topu|0|spor_esya yuv yum sari+ yesil~ kaucuk hafif
+pinpon topu|0|spor_esya yuv hafif beyaz+ plas masa
+bowling topu|1|spor_esya yuv sert agir delik parlak
+golf topu|0|spor_esya yuv sert beyaz+ hafif dis bahce
+bilardo topu|0|spor_esya yuv sert parlak renkli masa
+raket|2|spor_esya oyun uzun sapli delik ipli elle dis~
+beyzbol sopası|2|spor_esya ahsap~ metal~ uzun silindir elle dis
+hokey sopası|2|spor_esya ahsap~ uzun elle dis
+dart|0|spor_esya oyun keskin renkli cok_parca
+ok ve yay|2|spor_esya ahsap~ ipli keskin uzun dis eski
+bumerang|1|spor_esya oyun ahsap~ plas~ yassi hafif dis
+frizbi|1|spor_esya oyun plas yuv yassi hafif dis bahce deniz
+ip atlama ipi|1|spor_esya oyun ipli uzun yum sapli elle
+dambıl|1|spor_esya metal sert agir cift~ elle
+halter|3|spor_esya metal sert agir uzun elle
+yoga matı|2|spor_esya kaucuk yum yassi katlanir
+koşu bandı|4|spor_esya elek motor metal agir sabit modern
+bisiklet kaskı|1|spor_esya plas koru giy yuv dis
+kayak takımı|3|spor_esya uzun cift mevsim soguk dis
+snowboard|3|spor_esya uzun yassi mevsim soguk dis
+sörf tahtası|3|spor_esya uzun yassi deniz yuzer dis
+şnorkel|1|spor_esya plas kaucuk silindir delik deniz mevsim
+palet|1|spor_esya kaucuk cift deniz yuzer mevsim
+can simidi|2|spor_esya plas yuv delik koru deniz yuzer renkli
+can yeleği|2|spor_esya giy plas kumas koru deniz yuzer sari+
+satranç|2|oyun cok_parca ahsap~ plas~ masa siyah+ beyaz+ eski
+tavla|2|oyun ahsap katlanir cok_parca masa eski kahve+
+iskambil kağıdı|0|oyun kagit yassi hafif cok_parca yazili renkli canta~
+zar|0|oyun plas kose hafif yazili beyaz+
+domino|0|oyun plas~ ahsap~ kose yassi cok_parca
+yapboz|2|oyun kagit~ kose yassi cok_parca renkli masa
+lego|1|oyuncak plas cok_parca kose renkli
+oyuncak bebek|1|oyuncak plas kumas yum~
+peluş ayı|2|oyuncak kumas yum tuy~ uyku~ kahve+
+uçurtma|2|oyuncak kagit~ plas~ ucar gok hafif ipli renkli dis mevsim
+topaç|0|oyuncak ahsap~ doner eski
+misket|0|oyuncak cam yuv sert parlak renkli
+balon|1|oyuncak kaucuk yuv hafif ucar~ renkli
+trambolin|4|spor_esya oyun metal kumas yuv bahce dis
+salıncak|4|oyun metal ahsap ipli bahce dis
+kaydırak|4|oyun plas metal bahce dis renkli
+hulahop|2|oyun plas yuv delik hafif renkli
+düdük|0|spor_esya ses gurultu metal~ plas~ cep
+madalya|0|spor_esya metal parlak yuv ipli susle
+kupa ödül|1|spor_esya metal parlak ici sapli susle
+rubik küp|0|oyun plas kose doner renkli
+su tabancası|1|oyuncak plas sivi mevsim dis renkli
+oyun hamuru|0|oyuncak yum renkli koku~
+yüzücü gözlüğü|0|spor_esya plas kaucuk cam cift~ deniz
+boks eldiveni|1|spor_esya deri yum cift kirmizi~
+ağ|2|spor_esya ipli delik kumas katlanir
+
+# --- MÜZİK ALETLERİ ---
+gitar|3|muzikalet ahsap ipli uzun sapli elle eski kahve+ salon~
+elektro gitar|3|muzikalet elek ahsap ipli uzun sapli kablo gurultu modern
+bağlama|3|muzikalet ahsap ipli uzun sapli eski elle
+ud|2|muzikalet ahsap ipli yuv~ eski elle
+keman|2|muzikalet ahsap ipli uzun sapli elle eski kahve+
+viyola|2|muzikalet ahsap ipli uzun sapli elle eski
+çello|3|muzikalet ahsap ipli uzun sapli ayakli~ eski
+piyano|4|muzikalet ahsap metal tuslu agir siyah+ beyaz+ salon sabit eski
+org|3|muzikalet elek plas tuslu kablo modern salon
+akordeon|2|muzikalet tuslu katlanir ses gurultu elle
+flüt|1|muzikalet ahsap~ metal~ uzun silindir delik elle
+klarnet|2|muzikalet ahsap~ plas~ uzun silindir delik siyah+ elle
+saksafon|2|muzikalet metal parlak sari+ delik gurultu elle
+trompet|2|muzikalet metal parlak sari+ tuslu gurultu elle
+davul|2|muzikalet ahsap deri silindir yuv gurultu eski
+bateri|4|muzikalet metal ahsap cok_parca gurultu sabit
+darbuka|2|muzikalet metal~ tas~ silindir ici gurultu eski
+def|1|muzikalet ahsap deri yuv delik~ eski
+zil|1|muzikalet metal parlak yuv yassi gurultu cift~
+arp|4|muzikalet ahsap ipli agir eski
+banjo|2|muzikalet ahsap ipli yuv uzun
+ukulele|2|muzikalet ahsap ipli hafif uzun
+mızıka|0|muzikalet metal delik cep eski
+ksilofon|2|muzikalet ahsap~ metal~ renkli cok_parca
+marakas|1|muzikalet ahsap~ plas~ toz~ cift renkli
+ney|2|muzikalet ahsap uzun silindir delik eski
+zurna|1|muzikalet ahsap uzun silindir delik gurultu eski
+kemençe|2|muzikalet ahsap ipli uzun eski
+kanun|3|muzikalet ahsap ipli yassi masa~ eski
+metronom|1|muzikalet ahsap~ plas~ olc ses masa
+
+# --- DOĞA, COĞRAFYA, UZAY VE DOĞA OLAYLARI ---
+güneş|4|uzay yuv sicak isik sari+ gok sabit~ eski
+ay|4|uzay yuv beyaz+ parlak~ gece~ gok eski
+yıldız|4|uzay yuv isik parlak gece gok eski
+gezegen|4|uzay yuv gok eski
+dünya|4|uzay yuv mavi+ yesil~ gok deniz eski
+satürn|4|uzay yuv sari+ gok eski
+mars|4|uzay yuv kirmizi+ gok eski
+kuyruklu yıldız|4|uzay yuv kuyruk~ isik hizli gok
+meteor|4|uzay tas sicak isik hizli gok
+gökyüzü|4|dogal mavi+ gok dis gun eski
+bulut|4|dogaolay beyaz+ gri+ yum gok hareket islak gun
+yağmur|4|dogaolay sivi islak ses mevsim gok dis
+kar|4|dogaolay beyaz+ soguk mevsim yum islak dis sogut
+dolu|2|dogaolay yuv sert soguk islak mevsim gok dis
+şimşek|4|dogaolay isik hizli ses~ gok dis mevsim~
+yıldırım|4|dogaolay isik ses gurultu hizli tehlike gok dis
+gökkuşağı|4|dogaolay renkli isik yuv~ gok dis mevsim~
+rüzgar|4|dogaolay hareket ses~ mevsim~ dis
+kasırga|4|dogaolay doner hizli tehlike gurultu mevsim dis
+hortum (fırtına)|4|dogaolay doner hizli tehlike gurultu dis uzun
+sis|4|dogaolay beyaz+ islak~ mevsim dis
+deprem|4|dogaolay tehlike gurultu hareket dis
+yanardağ|4|yer_doga tas sicak isik tehlike orman_c~ agir
+lav|4|dogal sivi sicak isik tehlike kirmizi+ dis
+dağ|4|yer_doga tas agir soguk~ orman_c eski
+tepe|4|yer_doga tas eski yesil+ bahce~ sicak~
+vadi|4|yer_doga uzun orman_c eski
+kanyon|4|yer_doga tas uzun eski
+ova|4|yer_doga yassi yesil~ eski
+çöl|4|yer_doga sari+ toz sicak eski
+orman|4|yer_doga yesil+ kahve+ canli~ eski
+mağara|4|yer_doga tas eski soguk islak~ siyah+ ici delik tehlike~
+ada|4|yer_doga deniz yuv~ eski
+deniz|4|yer_doga sivi islak mavi+ tuzlu~ eski yesil~ gun bahce~
+okyanus|4|yer_doga sivi islak tuzlu~ eski tehlike+ siyah~ mavi+ dev
+göl|4|yer_doga sivi islak mavi+ eski
+nehir|4|yer_doga sivi islak uzun hareket~ mavi~ eski
+dere|4|yer_doga sivi islak uzun orman_c eski
+şelale|4|yer_doga sivi islak ses gurultu beyaz~ mavi~
+buzul|4|yer_doga soguk beyaz+ sert deniz~
+buzdağı|4|yer_doga soguk beyaz+ sert yuzer deniz
+bataklık|4|yer_doga islak kahve+ yesil~ tehlike~
+kaya|3|dogal tas sert agir gri kahve~ dis eski
+taş|1|dogal tas sert agir gri dis eski
+kum|0|dogal toz sari+ deniz dis eski
+toprak|0|dogal toz kahve+ bahce orman_c dis eski
+çamur|0|dogal islak yum kahve+ dis
+kristal|1|dogal tas seffaf parlak sert keskin~ susle
+elmas|0|dogal tas seffaf parlak sert para susle eski
+altın|1|dogal metal parlak sari+ agir para susle eski
+gümüş|1|dogal metal parlak gri agir para susle eski
+demir|2|dogal metal sert agir gri eski
+kömür|1|dogal tas siyah+ sicak~ eski
+petrol|2|dogal sivi siyah+ koku motor~
+buz|1|dogal soguk sert seffaf islak mut~ sogut
+ateş|2|dogal sicak isik kirmizi+ sari+ tehlike ses eski
+duman|2|dogal gri koku hafif gok~
+kül|0|dogal toz gri hafif eski
+dalga|4|dogaolay sivi islak hareket deniz ses
+gölge|3|dogal siyah+ yassi gun dis~
+fosil|1|dogal tas eski agir gri
+
+# --- MEKANLAR VE YAPILAR ---
+ev|4|yapi tas~ ahsap~ kose uyku~ gun eski
+apartman|4|yapi tas kose sokak gun modern
+gökdelen|4|yapi tas cam metal uzun modern sokak
+kulübe|4|yapi ahsap~ orman_c bahce eski
+çadır|3|yapi kumas katlanir uyku bahce orman_c dis
+iglo|3|yapi beyaz+ soguk yuv eski
+kale|4|yapi tas eski agir koru
+şato|4|yapi tas eski agir susle~ orman_c koru gri+
+saray|4|yapi tas eski agir sari~ beyaz~ susle+ parlak~
+köprü|4|yapi tas~ metal~ uzun deniz~ sokak eski
+tünel|4|yapi tas uzun sokak~
+baraj|4|yapi tas deniz sivi~ modern
+deniz feneri|4|yapi tas uzun isik deniz beyaz+
+kule|4|yapi tas~ metal~ uzun sokak eski
+yel değirmeni|4|yapi ahsap~ tas~ doner eski
+cami|4|yapi tas yuv~ eski sokak ses~ yesil~ beyaz+ gun mavi~
+kilise|4|yapi tas eski sokak kahve~ gri+ ses+ kose~
+müze|4|yapi tas eski sokak
+kütüphane|4|yapi tas kagit~ okul~ ofis~ sokak
+okul|4|yapi tas okul sokak gun
+üniversite|4|yapi tas okul sokak modern~
+hastane|4|yapi tas hastane sokak beyaz+
+eczane|4|yapi tas hastane sokak
+market|4|yapi tas sokak gun
+restoran|4|yapi tas sokak servis pisir tuzlu etli~ masa
+kafe|4|yapi tas sokak servis sicak_ye tatli~ kahvalti~ gun
+fırın dükkanı|4|yapi tas sokak servis isi
+otel|4|yapi tas uyku sokak
+sinema|4|yapi tas oyun sokak
+tiyatro|4|yapi tas oyun eski
+stadyum|4|yapi tas spor sokak yuv~
+havaalanı|4|yapi tas ulasim modern
+tren garı|4|yapi tas ulasim eski
+liman|4|yapi tas deniz ulasim
+otopark|4|yapi tas ulasim sokak
+benzin istasyonu|4|yapi tas motor sokak
+park|4|yer_doga bahce sokak yesil+ oyun~
+hayvanat bahçesi|4|yapi bahce hayvan~ sokak
+lunapark|4|yapi oyun isik ses sokak
+plaj|4|yer_doga deniz toz~ mevsim
+çiftlik|4|yapi bahce eski
+fabrika|4|yapi metal tas gurultu modern
+banka|4|yapi tas para sokak
+postane|4|yapi tas ilet sokak
+karakol|4|yapi tas koru sokak
+piramit|4|yapi tas eski sari+
+heykel|3|yapim tas~ metal~ susle sokak~ eski
+çeşme|3|yapi tas sivi islak sokak bahce eski
+havuz|4|yapi tas sivi islak mavi+ deniz~ spor~ mevsim
+sera|4|yapi cam seffaf bahce bitki~
+alışveriş merkezi|4|yapi tas cam modern sokak
+
+# --- PARA, BELGE, SAĞLIK, SOKAK VE DİĞER GÜNLÜK EŞYALAR ---
+banknot|0|yapim kagit yassi hafif para yazili renkli canta cep gun
+madeni para|0|yapim metal yuv yassi parlak para yazili canta cep gun eski
+kredi kartı|0|yapim plas yassi kose yazili canta cep modern gun sari~ parlak~ para
+kimlik kartı|0|yapim plas yassi kose para yazili canta modern gun koru beyaz~ mavi~ cep
+pasaport|0|yapim kagit yassi kose para yazili canta katlanir
+bilet|0|yapim kagit yassi hafif para yazili canta
+fiş|0|yapim kagit yassi hafif para yazili beyaz+ gun
+uyku tulumu|2|yapim kumas yum katlanir uyku bahce orman_c dis
+kamp ocağı|1|yapim metal isi sicak pisir orman_c dis
+pusula|0|yapim metal cam olc yuv dis orman_c eski gri+
+ilk yardım çantası|2|yapim plas kumas hastane koru bakim beyaz+ kirmizi+ ici
+sargı bezi|1|yapim kumas yum beyaz+ hastane bakim koru
+şırınga|0|yapim plas metal keskin sivi~ hastane bakim
+ilaç hapı|0|yapim yuv~ beyaz~ hastane bakim cep~
+şurup|1|yapim cam sivi tatli~ kapak hastane bakim
+stetoskop|1|yapim metal kaucuk uzun hastane bakim ses
+koltuk değneği|3|yapim metal~ ahsap~ uzun hastane bakim cift~
+bayrak|2|yapim kumas yassi renkli yazili~ dis eski
+taç|1|yapim metal parlak yuv susle eski
+trafik ışığı|3|yapim elek metal isik renkli kirmizi+ sari+ yesil+ sokak dis sabit
+trafik levhası|2|yapim metal yazili renkli sokak dis sabit
+posta kutusu|2|yapim metal kose ici sokak dis sabit
+çöp konteyneri|4|yapim metal~ plas~ ici kapak teker sokak dis
+bank|3|yapim ahsap metal ayakli bahce sokak dis sabit
+sokak lambası|4|yapim elek metal isik uzun sokak dis sabit
+yangın söndürücü|2|yapim metal kirmizi+ silindir agir koru ofis okul
+güvenlik kamerası|1|yapim elek metal plas cam koru sokak~ sabit modern
+baston|3|yapim ahsap~ metal~ uzun sapli bakim eski
+çit|4|yapim ahsap~ metal~ uzun bahce dis sabit
+çapa gemi|3|yapim metal agir deniz ipli bagla
+olta|3|yapim plas~ ahsap~ ipli uzun keskin~ deniz spor~ dis
+kafes|3|yapim metal ici delik sakla hayvan~
+akvaryum|3|yapim cam ici seffaf sivi islak salon~ deniz~
+arı kovanı|3|yapim ahsap ici bahce dis sari+ delik tatli~ tehlike~
+köpek kulübesi|3|yapim ahsap ici bahce dis kahve+ koru hayvan~ kose
+eyer|2|yapim deri kahve+ eski dis
+nal|0|yapim metal yuv eski
+çan|1|yapim metal ici ses gurultu eski
+siren|2|yapim elek metal ses gurultu isik~ koru dis
+megafon|2|yapim elek plas ses gurultu sapli dis
+kalkan|3|yapim metal~ ahsap~ yassi koru eski
+kılıç|3|yapim metal keskin keser uzun sapli eski gri+
+mızrak|3|yapim ahsap metal keskin uzun eski
+zırh|3|yapim giy metal agir koru eski gri+
+kask|1|yapim giy plas~ metal~ sert koru yuv dis
+baret|1|yapim giy plas sert koru sari+ dis tamir
+kum saati|1|yapim cam ahsap~ toz olc eski masa
+güneş saati|2|yapim tas olc bahce dis eski
+terazi|2|yapim metal~ plas~ olc masa eski
+yastık kılıfı|2|yapim kumas yum yassi yat uyku
+anahtarlık|0|yapim metal~ plas~ susle bagla cep canta gun
+kablo bağı|0|yapim plas uzun bagla tamir
+çamaşır mandalı|0|yapim plas~ ahsap~ bagla bahce~
+çamaşır ipi|3|yapim ipli uzun bahce~ dis
+askılık|4|yapim ahsap~ metal~ ayakli uzun sakla salon
+sepet|2|yapim ahsap~ plas~ ici sapli delik sakla
+çuval|3|yapim kumas ici sakla kahve~
+kutu|2|yapim kagit kose ici kapak sakla
+poşet|1|yapim plas yum hafif ici sakla gun
+kova buz|1|yapim metal ici mut soguk
+mumluk|1|yapim metal~ cam~ susle masa
+tütsü|1|yapim ahsap koku sicak~ susle
+yelpaze|1|yapim kagit~ ahsap~ katlanir yassi mevsim elle sogut
+çekiç tokmak|1|yapim ahsap sert sapli
+gönye|1|yapim metal plas olc yassi tamir yazi
+kar küresi|1|yapim cam sivi yuv susle mevsim masa
+mıknatıs|0|yapim metal sert agir masa gri+
+düdüklü çaydanlık|2|yapim metal ici sapli kapak ses mut sicak
+saç tokası|0|yapim plas~ metal~ bakim susle canta~
+tırnak cilası çıkarıcı|1|yapim sivi plas koku bakim temiz
+göz damlası|0|yapim sivi plas hastane bakim canta~ seffaf+ yum~ cep
+burun spreyi|0|yapim sivi plas hastane bakim canta~ tuslu+ silindir koku~ ses~
+sıcak su torbası|2|yapim kaucuk yum islak isi yat bakim
+pense yankeski|1|yapim metal plas keser sapli tamir
+karabina|0|yapim metal bagla spor~ dis
+çakıl taşı|0|dogal tas yuv sert dis deniz gri
+deniz kabuğu|0|dogal kabuk sert yuv~ deniz beyaz~ susle
+kozalak|0|dogal ahsap sert diken orman_c bahce kahve+ dis
+tüy|0|dogal hafif yum uzun~ beyaz~
+yaprak|0|dogal bitki yassi hafif yesil+ dis
+dal|1|dogal ahsap uzun sert kahve+ orman_c dis
+kök|1|dogal ahsap uzun kahve+ orman_c dis
+tohum|0|dogal yuv~ hafif bahce dis
+saman|1|dogal sari+ hafif yum eski bahce dis
+odun|2|dogal ahsap sert agir sicak~ kahve+ eski
+köpek tasması|1|yapim kumas~ bagla ipli dis deri+
+mama kabı|1|yapim metal~ plas~ ici mut~ bahce~
+kedi kumu|2|yapim toz tas~ koku~ temiz
+kuş kafesi|3|yapim metal ici delik sakla salon~
+balık oltası yemi|0|yapim plas~ kaucuk~ renkli deniz
+çay süzgeci|0|yapim metal delik ici mut servis
+kahve filtresi|0|yapim kagit hafif mut servis
+fırın eldiveni|1|yapim kumas yum koru mut isi
+tuz değirmeni|1|yapim ahsap~ cam~ silindir disli mut servis beyaz+ tuzlu
+biber değirmeni|1|yapim ahsap~ cam~ silindir disli mut servis siyah+ eksi koku
+buz kıracağı|1|yapim metal keskin mut soguk
+kapı tokmağı|1|yapim metal sert sapli zemin
+kapı dürbünü|0|yapim cam metal delik zemin koru
+priz dönüştürücü|0|yapim plas metal elek canta~ modern
+ekran koruyucu|0|yapim cam~ plas~ yassi seffaf modern
+telefon kılıfı|0|yapim plas~ kaucuk~ deri~ koru modern gun
+tablet kalemi|0|yapim elek plas uzun yazi modern
+webcam|0|yapim elek cam kablo ofis masa modern
+kulak içi kulaklık|0|yapim elek pil ses muzik cep canta modern
+mikro dalga fırın|2|yapim elek metal cam kose ici kapak isi pisir mut kablo ses
+# --- EK AĞAÇLAR, BAHARATLAR VE GÜNLÜK EŞYALAR ---
+ceviz ağacı|4|agac yesil+ kahve+ bahce orman_c dis eski
+portakal ağacı|4|agac yesil+ kahve+ sari+ bahce dis koku~ tatli~ yuv~
+limon ağacı|4|agac yesil+ kahve+ sari~ bahce dis koku~ eksi~ diken~ sos~
+kiraz ağacı|4|agac cicek yesil+ kahve+ kirmizi+ bahce dis tatli~
+söğüt ağacı|4|agac yesil+ kahve+ uzun deniz bahce dis yum soguk~ orman_c
+kavak ağacı|4|agac yesil+ kahve+ uzun sokak bahce dis
+selvi ağacı|4|agac yesil+ kahve+ uzun bahce dis eski
+incir ağacı|4|agac yesil+ kahve+ bahce dis eski tatli~ yum~ mavi~ siyah~
+hurma ağacı|4|agac yesil+ kahve+ uzun dis eski
+badem ağacı|4|agac cicek yesil+ kahve+ bahce dis sert~ beyaz+
+soya sosu|1|sos yenir sivi tuzlu siyah+ mut
+nar ekşisi|1|sos yenir sivi eksi kirmizi~ siyah+ mut
+pul biber|0|sos yenir toz eksi kirmizi+ koku mut
+kimyon|0|sos yenir toz kahve+ koku mut
+kekik|0|sos yenir toz yesil+ kahve~ koku mut
+tarçın|0|sos yenir toz tatli~ kahve+ koku mut
+vanilya|0|sos yenir toz tatli beyaz+ koku mut
+susam|0|sos yenir toz kahve~ beyaz~ mut
+salça|1|sos yenir tuzlu kirmizi+ mut
+tahin|1|sos yenir sivi~ kahve+ kahvalti mut
+pekmez|1|sos yenir sivi~ tatli siyah+ kahve+ kahvalti mut
+derin dondurucu|4|yapim elek metal beyaz+ kose ici kapak sogut kablo mut agir sabit
+su sebili|3|yapim elek plas metal sogut isi sivi ofis mut sabit beyaz+
+buz torbası|1|yapim plas kaucuk sogut islak hastane bakim mut
+guinea pig|1|memeli evcil tuy yum dortayak ses kahve~ beyaz~
+şinşila|1|memeli evcil tuy yum kuyruk dortayak gri+
+çamaşır sepeti|3|yapim plas kumas ici delik banyo sakla
+tırnak törpüsü|0|yapim kagit yassi bakim canta~
+bebek bezi|1|yapim kumas plas yum beyaz+ bakim
+emzik|0|yapim kaucuk plas yuv bakim yum
+biberon|1|yapim plas cam silindir ici kapak olc mut
+puset|3|tasit teker kumas metal katlanir sokak dis hafif+ mevsim~ yassi~
+kahve fincanı|0|yapim tas silindir ici sapli kirilir servis mut beyaz+ koku~
+şerbet|1|icecek tatli soguk_ye kirmizi~ sari~ eski
+kısır|2|yenir tuzlu eksi soguk_ye kirmizi~ yesil~ toz mut
+mantı|2|yenir tuzlu hamur etli sicak_ye pisir sutlu~ mut eski
+imambayıldı|2|yenir tuzlu sebze sicak_ye pisir mavi~ siyah~ mut eski
+sarma|1|yenir tuzlu sebze sicak_ye~ soguk_ye~ uzun yesil+ mut eski
+dolma|1|yenir tuzlu sebze sicak_ye pisir ici mut eski
+çiğ köfte|1|yenir eksi tuzlu soguk_ye atistirma kirmizi+ kahve+ mut

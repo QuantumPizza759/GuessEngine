@@ -1,0 +1,194 @@
+# Format: id|soru metni|grup|netlik (h=kesin, m=orta, s=yumuşak)
+# Oyunbozan, meta (harf/hece/fiyat/yıl) veya tek-nesne ele veren sorular KESİNLİKLE yoktur.
+
+# --- GENEL KATEGORİ ---
+canli|Canlı bir varlık mı?|tur|h
+hayvan|Bir hayvan mı?|tur|h
+bitki|Canlı bir bitki mi (ağaç, çiçek, ot vb.)?|tur|h
+yapim|İnsan yapımı bir şey mi?|tur|h
+dogal|Doğada kendiliğinden oluşan/büyüyen bir şey mi?|tur|h
+yenir|Yenilebilir bir şey mi?|tur|h
+icilir|İçilebilir bir şey mi?|tur|h
+giy|İnsanların üzerine giydiği veya taktığı bir şey mi?|tur|h
+ulasim|Ulaşım veya taşıma için kullanılan bir araç mı?|tur|h
+yapi|İnsanların yaptığı sabit bir yapı veya mekan mı?|tur|h
+dogaolay|Bir doğa veya hava olayı mı?|tur|h
+uzay|Uzayla veya gökyüzüyle ilgili bir gök cismi mi?|tur|h
+muzikalet|Bir müzik aleti mi?|tur|h
+oyun|Oyun, oyuncak veya eğlence aracı mı?|tur|h
+spor|Spor veya egzersizle doğrudan ilgili mi?|tur|h
+mobilya|Ev ya da ofiste kullanılan bir mobilya mı?|tur|h
+alet|Tamir, üretim veya iş yapmak için kullanılan bir alet mi?|tur|h
+kirtasiye|Kırtasiye, yazı veya ofis malzemesi mi?|tur|h
+susle|Süs veya dekorasyon amaçlı kullanılır mı?|tur|s
+
+# --- BOYUT ---
+cep|Cebine rahatça sığar mı?|boyut|h
+el|Tek elinde kolayca tutabilir misin?|boyut|h
+mikro|Bir mikrodalga fırının içine sığar mı?|boyut|h
+tasi|Bir insan onu tek başına kaldırıp taşıyabilir mi?|boyut|h
+boy|En az bir insan boyunda ya da daha büyük mü?|boyut|h
+dev|Bir arabadan veya küçük bir odadan bile büyük mü?|boyut|h
+
+# --- CANLI ÖZELLİKLERİ ---
+memeli|Bir memeli hayvan mı (yavrusunu sütle besleyen)?|canli|h
+kus|Bir kuş mu?|canli|h
+balik|Bir balık mı?|canli|h
+surungen|Bir sürüngen mi (yılan, timsah, kaplumbağa gibi)?|canli|h
+bocek|Bir böcek veya çok küçük eklembacaklı/omurgasız mı?|canli|h
+evcil|İnsanların evde veya yanında evcil olarak beslediği bir canlı mı?|canli|m
+ciftlik|Çiftlikte yetiştirilen bir canlı mı?|canli|m
+vahsi|Doğada vahşi/yabani olarak yaşayan bir canlı mı?|canli|m
+yirtici|Avlanan veya etçil/yırtıcı bir canlı mı?|canli|m
+tehlike|İnsanlar için zehirli, saldırgan veya tehlikeli olabilir mi?|canli|m
+ucar|Uçabilir mi?|canli|h
+yuzer|Suda yüzebilir veya suda mı yaşar?|canli|h
+suda|Yaşamını büyük ölçüde suda mı geçirir?|canli|h
+tuy|Üzeri tüyle (kuş tüyü veya kürk/post) kaplı mı?|canli|m
+kabuk|Sert bir kabuğu veya pulları var mı?|canli|m
+kanat|Kanatları var mı?|canli|h
+kuyruk|Belirgin bir kuyruğu var mı?|canli|m
+dortayak|Dört bacağı/ayağı var mı?|canli|h
+ikiayak|Genelde iki ayak üzerinde mi durur/yürür?|canli|m
+boynuz|Boynuzu, kıskacı veya belirgin çıkıntılı silahları var mı?|canli|m
+gece|Genellikle gece aktif olan bir canlı mı?|canli|s
+suru|Genelde sürü veya koloni halinde mi yaşar?|canli|s
+yumurta|Yumurtlayarak mı çoğalır?|canli|h
+gaga|Gagası var mı?|canli|h
+agac|Bir ağaç türü mü?|canli|h
+cicek|Çiçek açmasıyla bilinen veya bir çiçek türü mü?|canli|m
+orman_c|Genellikle ormanda veya kırsalda mı bulunur?|canli|s
+
+# --- YİYECEK VE İÇECEK ---
+meyve|Bir meyve veya kuruyemiş mi?|yemek|h
+sebze|Bir sebze veya yeşillik mi?|yemek|h
+tatli|Tadı belirgin şekilde tatlı mı?|yemek|m
+tuzlu|Genellikle tuzlu veya baharatlı mı tüketilir?|yemek|m
+eksi|Tadı ekşi veya acı mı olabilir?|yemek|s
+sicak_ye|Genellikle sıcak mı tüketilir?|yemek|m
+soguk_ye|Genellikle soğuk veya oda sıcaklığında mı tüketilir?|yemek|m
+pisir|Tüketilmeden önce pişirilir veya işlenir mi?|yemek|m
+kahvalti|Kahvaltıda sıkça tüketilir mi?|yemek|s
+sutlu|Süt veya süt ürünü içerir mi?|yemek|h
+hamur|Un, tahıl veya hamurdan yapılan bir yiyecek mi?|yemek|h
+etli|Et, tavuk veya deniz ürünü içerir mi?|yemek|h
+sos|Baharat, sos veya yemeklere lezzet katan bir malzeme mi?|yemek|m
+atistirma|Atıştırmalık veya tatlı/abur cubur olarak yenir mi?|yemek|s
+soyulur|Yenmeden önce kabuğu soyulur veya kırılır mı?|yemek|m
+cekirdek|İçinde belirgin çekirdek(ler) bulunur mu?|yemek|m
+
+# --- MALZEME VE YAPI ---
+ahsap|Ağaç veya ahşap içerir mi?|malzeme|m
+metal|Metal içerir mi?|malzeme|m
+plas|Plastik içerir mi?|malzeme|s
+cam|Cam içerir mi?|malzeme|m
+kumas|Kumaş, ip, pamuk veya tekstilden mi yapılır?|malzeme|m
+kagit|Kağıt veya karton içerir mi?|malzeme|m
+tas|Taş, beton, toprak, kil veya seramik içerir mi?|malzeme|m
+deri|Deri veya suni deri içerir mi?|malzeme|s
+kaucuk|Kauçuk, lastik veya silikon içerir mi?|malzeme|s
+sivi|Sıvı halde mi (veya içi çoğunlukla sıvı mı)?|malzeme|h
+toz|Toz, tane veya çok küçük parçacıklardan mı oluşur?|malzeme|m
+
+# --- FİZİKSEL ÖZELLİKLER ---
+sert|Dokunulduğunda sert bir yapıda mı?|fizik|m
+yum|Dokunulduğunda yumuşak veya esnek mi?|fizik|m
+kirilir|Düşerse kolayca kırılabilir veya dağılabilir mi?|fizik|m
+keskin|Keskin bir kenarı veya sivri bir ucu var mı?|fizik|h
+agir|Boyutuna göre ağır sayılır mı?|fizik|s
+hafif|Çok hafif bir şey mi?|fizik|s
+yuv|Yuvarlak, küresel veya oval şekilli mi?|fizik|s
+uzun|İnce ve uzun bir şekli var mı?|fizik|s
+yassi|Yassı veya düz (levha/sayfa gibi) bir şekli var mı?|fizik|s
+silindir|Silindir veya boru/tüp şeklinde mi?|fizik|s
+kose|Köşeli, dikdörtgen veya kutu şeklinde mi?|fizik|s
+ici|İçi boş mu (ya da içine bir şey konulabilir mi)?|fizik|m
+delik|Üzerinde belirgin delik(ler) veya açıklıklar var mı?|fizik|s
+seffaf|İçi veya arkası görülebilen şeffaf bir yapısı var mı?|fizik|m
+parlak|Parlak, metalik veya ışığı yansıtan bir yüzeyi var mı?|fizik|s
+sicak|Dokunulduğunda sıcak veya ısıyla/ateşle ilişkili mi?|fizik|m
+soguk|Soğuk, buz veya kış soğuğuyla ilişkili mi?|fizik|m
+islak|Islak, nemli veya suyla doğrudan temas eden bir şey mi?|fizik|m
+diken|Üzeri pürüzlü, tırtıklı veya dikenli mi?|fizik|s
+
+# --- RENK (YUMUŞAK) ---
+beyaz|Genellikle beyaz veya çok açık renkli mi?|renk|s
+siyah|Genellikle siyah veya çok koyu renkli mi?|renk|s
+kirmizi|Sıkça kırmızı veya pembe renkte mi görülür?|renk|s
+sari|Sıkça sarı veya turuncu renkte mi görülür?|renk|s
+yesil|Sıkça yeşil renkte mi görülür?|renk|s
+mavi|Sıkça mavi veya mor renkte mi görülür?|renk|s
+kahve|Genellikle kahverengi veya bej tonlarında mı?|renk|s
+gri|Genellikle gri veya metalik gümüş renginde mi?|renk|s
+renkli|Çoğunlukla çok renkli veya desenli mi?|renk|s
+
+# --- ENERJİ, TEKNOLOJİ VE MEKANİK ---
+elek|Elektrik veya pil ile çalışır mı?|enerji|h
+pil|Çoğunlukla pille veya şarjlı bataryayla mı çalışır?|enerji|m
+motor|İçinde motor var mı veya yakıt tüketir mi?|enerji|h
+ekran|Bir ekranı var mı?|enerji|h
+net|İnternet, Wi-Fi veya kablosuz bağlantı kullanır mı?|enerji|h
+tuslu|Üzerinde tuşlar, düğmeler veya anahtarlar var mı?|enerji|m
+ses|Belirgin bir ses çıkarır mı?|enerji|m
+muzik|Müzik çalar, üretir veya müzikle doğrudan ilgili mi?|enerji|h
+isik|Işık saçar veya aydınlatma sağlar mı?|enerji|h
+isi|Isı üretir veya bir şeyi ısıtmaya yarar mı?|enerji|h
+sogut|Bir şeyi soğutur veya serinletir mi?|enerji|h
+doner|Dönen bir parçası veya pervanesi var mı?|enerji|m
+teker|Tekerlekleri var mı?|enerji|h
+kablo|Genelde kabloyla veya fişle kullanılır mı?|enerji|m
+katlanir|Katlanabilir, açılıp kapanabilir veya bükülebilir mi?|enerji|m
+
+# --- MEKAN ---
+mut|Genellikle mutfakta bulunur veya kullanılır mı?|mekan|s
+banyo|Genellikle banyoda veya tuvalette bulunur mu?|mekan|s
+yat|Genellikle yatak odasında bulunur mu?|mekan|s
+salon|Genellikle salon veya oturma odasında bulunur mu?|mekan|s
+ofis|Genellikle ofis veya çalışma ortamında bulunur mu?|mekan|s
+okul|Genellikle okulda veya eğitimde kullanılır mı?|mekan|s
+bahce|Bahçede, parkta veya balkonda sıkça görülür mü?|mekan|s
+sokak|Sokakta, caddede veya dış yolda sıkça görülür mü?|mekan|s
+dis|Çoğunlukla dışarıda (açık havada) mı bulunur/kullanılır?|mekan|m
+deniz|Deniz, göl, nehir veya su kenarıyla ilgili mi?|mekan|m
+gok|Gökyüzünde, havada veya yüksekte mi bulunur/hareket eder?|mekan|m
+canta|Çantada veya cüzdanda taşınması yaygın mı?|mekan|s
+masa|Genellikle masa üzerinde durur veya kullanılır mı?|mekan|s
+zemin|Genellikle zeminde, duvarda veya tavanda sabit/serili mi durur?|mekan|s
+hastane|Hastane, eczane veya tıbbi bakımla ilgili mi?|mekan|m
+
+# --- KULLANIM AMACI ---
+elle|Kullanılırken elde tutulması veya elle yönetilmesi gerekir mi?|kullanim|m
+temiz|Temizlik veya hijyen için kullanılır mı?|kullanim|h
+tamir|Tamir, inşaat, marangozluk veya bahçe işinde kullanılır mı?|kullanim|h
+yazi|Yazı yazmak, çizmek veya okumak için kullanılır mı?|kullanim|h
+ilet|İletişim veya bilgi paylaşımı için kullanılır mı?|kullanim|h
+sakla|Başka şeyleri saklamak, düzenlemek veya taşımak için kullanılır mı?|kullanim|m
+koru|Bir şeyi veya insanı korumak/güvenlik için kullanılır mı?|kullanim|m
+uyku|Uyku veya dinlenme için kullanılır mı?|kullanim|h
+olc|Bir şeyi ölçmek, tartmak veya zamanı göstermek için kullanılır mı?|kullanim|h
+servis|Yemek pişirme, yeme veya servis etme aracı mı?|kullanim|h
+keser|Kesmek, delmek, koparmak veya kazmak için kullanılır mı?|kullanim|h
+bagla|Bir şeyleri bağlamak, tutturmak veya kilitlemek için kullanılır mı?|kullanim|m
+bakim|Kişisel bakım, güzellik veya sağlık için kullanılır mı?|kullanim|h
+
+# --- PARÇA VE YAPISAL İPUÇLARI ---
+sapli|Bir sapı veya kulpu var mı?|parca|m
+kapak|Bir kapağı var mı?|parca|m
+ayakli|Ayakları veya bacakları var mı?|parca|m
+ipli|İp, halat, zincir, tel veya kordon içerir mi?|parca|m
+disli|Dişleri, kılları, tarak benzeri çıkıntıları veya çarkı var mı?|parca|m
+cift|Genellikle çift (2 adet) olarak mı kullanılır?|parca|h
+cok_parca|Birden fazla bağımsız parçadan veya setten mi oluşur?|parca|s
+yazili|Üzerinde yazı, sayı, işaret veya resim olması yaygın mı?|parca|s
+
+# --- DUYU, HAREKET VE ZAMAN ---
+koku|Güçlü veya belirgin bir kokusu var mı?|duyu|s
+gurultu|Çalıştığında veya hareket ettiğinde oldukça gürültülü mü?|duyu|m
+hareket|Kendi kendine (veya bir motorla/canlı güçle) yer değiştirebilir mi?|hareket|h
+hizli|Çok hızlı hareket edebilir mi?|hareket|m
+sabit|Normalde olduğu yerde sabit duran bir şey mi?|hareket|m
+gun|Çoğu insanın hemen her gün kullandığı veya gördüğü bir şey mi?|zaman|s
+eski|Yüzlerce/binlerce yıldır var olan (tarihi/geleneksel) bir şey mi?|zaman|s
+modern|Modern teknolojinin ürünü (yeni nesil) bir şey mi?|zaman|m
+mevsim|Belirli bir mevsime (yaz, kış, yağmurlu gün vb.) özgü mü?|zaman|s
+para|Para, kimlik, belge veya maddi değer/ödeme ile ilgili mi?|zaman|h
